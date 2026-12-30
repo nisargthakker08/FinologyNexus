@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Data Extraction · PDF, Statement &amp; Invoice Data to Excel | Finology Nexus</title>
+  <meta name="description" content="We extract data from PDFs, bank statements, invoices, filings and portals, check it against the source and deliver clean CSV, Excel or import files.">
+  <meta name="author" content="Finology Nexus">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+  <link rel="canonical" href="https://www.finologynexus.com/data-extraction.html">
+  <link rel="icon" type="image/png" href="finology-logofavicon.png">
+  <meta name="theme-color" content="#0e1a28">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Finology Nexus">
+  <meta property="og:title" content="Data Extraction · PDF, Statement &amp; Invoice Data to Excel | Finology Nexus">
+  <meta property="og:description" content="We extract data from PDFs, bank statements, invoices, filings and portals, check it against the source and deliver clean CSV, Excel or import files.">
+  <meta property="og:url" content="https://www.finologynexus.com/data-extraction.html">
+  <meta property="og:image" content="https://www.finologynexus.com/finology-logo.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@FinologyN57162">
+  <script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "AccountingService",
+   "@id": "https://www.finologynexus.com/#organization",
+   "name": "Finology Nexus",
+   "url": "https://www.finologynexus.com/",
+   "logo": "https://www.finologynexus.com/finology-logo.png",
+   "email": "info@finologynexus.com",
+   "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Ahmedabad",
+    "addressRegion": "Gujarat",
+    "addressCountry": "IN"
+   },
+   "sameAs": [
+    "https://www.linkedin.com/company/finology-nexus/",
+    "https://x.com/FinologyN57162"
+   ]
+  },
+  {
+   "@type": "Service",
+   "name": "Financial data extraction",
+   "provider": {
+    "@id": "https://www.finologynexus.com/#organization"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What documents can you work with?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Digital and scanned PDFs, images, spreadsheets, emails and web portals. Very poor scans may need manual entry, which we will flag in the quote."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How do you keep the data accurate?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "We check totals and balances against the source, remove duplicates, standardise formats, and list anything uncertain in an exceptions log. A person reviews every batch."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How is it priced?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Per batch or per month, based on volume and complexity. We quote a fixed price after seeing a sample of your documents."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What happens to our documents afterwards?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "We sign an NDA before receiving anything and delete working copies after delivery, unless you ask us to keep them for a recurring job."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can you extract data from websites?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes, from public sites and portals you have access to, within their terms of use."
+     }
+    }
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://www.finologynexus.com/index.html"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Services",
+     "item": "https://www.finologynexus.com/services.html"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Data Extraction",
+     "item": "https://www.finologynexus.com/data-extraction.html"
+    }
+   ]
+  }
+ ]
+}
+  </script>
+  <script>window.FN_FORM_HANDLED = true;</script>
+  <!-- Google Tag Manager -->
+  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+  new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+  j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+  'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+  })(window,document,'script','dataLayer','G-GZ1RDVHZZP');</script>
+  <!-- End Google Tag Manager -->
+
+  <!-- Microsoft Clarity -->
+  <script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+      c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+      t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+      y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window,document,"clarity","script","s1b20qvd2s");
+  </script>
+
+<!-- ================================================================
+     FINOLOGY NEXUS · UNIVERSAL SNIPPET v5
+     Replaces v4. Paste just before </head> on EVERY page.
+     ALSO DELETE from every page (near </body>):
+       - the <script> containing "async function trackVisit()"
+       - the <script> containing "(async function () { function getSession()"
+     Requires supabase-visitors-fix.sql to have been run once.
+     ================================================================ -->
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script>
+/* ── CONFIG ──────────────────────────────────────────────────── */
+const SB_URL  = 'https://bsloiodfgwdvnxrrefsz.supabase.co';
+const SB_KEY  = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImJzbG9pb2RmZ3dkdm54cnJlZnN6Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3NjU1NDQ5MDcsImV4cCI6MjA4MTEyMDkwN30.Et_i7L3RMM4l4_aqLndNWW--cZJ0uYRHmHa0hAhe9Ug';
+const EDGE_FN = 'https://bsloiodfgwdvnxrrefsz.supabase.co/functions/v1/send-notification';
+const sb = supabase.createClient(SB_URL, SB_KEY);
+
+/* ── SESSION ─────────────────────────────────────────────────── */
+function getSession() {
+  const now = Date.now(), idle = 30 * 60 * 1000;
+  let sid = null, last = 0;
+  try {
+    sid  = localStorage.getItem('fn_sid');
+    last = parseInt(localStorage.getItem('fn_sid_t') || '0');
+    if (!sid || now - last > idle) { sid = crypto.randomUUID(); localStorage.setItem('fn_sid', sid); }
+    localStorage.setItem('fn_sid_t', now);
+  } catch (e) { sid = sid || crypto.randomUUID(); }
+  return sid;
+}
+
+/* ── SOURCE DETECTION ────────────────────────────────────────── */
+function getSource() {
+  const p = new URLSearchParams(window.location.search);
+  let source = p.get('utm_source') || 'organic';
+  const ref = document.referrer || '';
+  if (!p.get('utm_source') && ref) {
+    try {
+      const h = new URL(ref).hostname.replace('www.', '');
+      if (h.includes('google'))                               source = 'google';
+      else if (h.includes('linkedin'))                        source = 'linkedin';
+      else if (h.includes('instagram'))                       source = 'instagram';
+      else if (h.includes('facebook'))                        source = 'facebook';
+      else if (h.includes('twitter') || h.includes('x.com')) source = 'twitter';
+      else if (h.includes('youtube'))                         source = 'youtube';
+      else source = h;
+    } catch (e) {}
+  }
+  return {
+    source,
+    utm_source:   p.get('utm_source')   || null,
+    utm_medium:   p.get('utm_medium')   || null,
+    utm_campaign: p.get('utm_campaign') || null,
+    referrer:     ref || 'direct',
+  };
+}
+
+/* ── DEVICE ──────────────────────────────────────────────────── */
+function getDevice() {
+  const ua = navigator.userAgent;
+  if (/tablet|ipad/i.test(ua))           return 'tablet';
+  if (/mobile|iphone|android/i.test(ua)) return 'mobile';
+  return 'desktop';
+}
+
+/* ── BOT FILTER ──────────────────────────────────────────────── */
+function isBot() {
+  return /bot|crawler|spider|googlebot|bingbot|slurp|duckduck|baidu|yandex|dataprovider|applebot|headless/i
+    .test(navigator.userAgent);
+}
+
+/* ── GEO (two providers, short timeouts) ─────────────────────── */
+async function getGeo() {
+  try {
+    const r = await fetch('https://api.ipapi.is/', { signal: AbortSignal.timeout(3500) });
+    const d = await r.json();
+    if (d && d.location) return {
+      country: d.location.country || null, country_code: d.location.country_code || null,
+      city: d.location.city || null, region: d.location.state || null,
+    };
+  } catch (e) {}
+  try {
+    const r2 = await fetch('https://ipapi.co/json/', { signal: AbortSignal.timeout(3000) });
+    const d2 = await r2.json();
+    if (d2 && !d2.error) return {
+      country: d2.country_name || null, country_code: d2.country_code || null,
+      city: d2.city || null, region: d2.region || null,
+    };
+  } catch (e) {}
+  return null;
+}
+
+/* ── UPDATE VISIT (RPC; keepalive survives page close) ───────── */
+function updateVisit(id, data) {
+  return fetch(SB_URL + '/rest/v1/rpc/update_visit', {
+    method: 'POST',
+    keepalive: true,
+    headers: { 'apikey': SB_KEY, 'Authorization': 'Bearer ' + SB_KEY, 'Content-Type': 'application/json' },
+    body: JSON.stringify({ p_id: id, p_data: data }),
+  }).catch(() => {});
+}
+
+/* ── SCROLL TRACKING ─────────────────────────────────────────── */
+let maxScroll = 0;
+function onScroll() {
+  const h = document.documentElement.scrollHeight || 1;
+  const pct = Math.round(((window.scrollY + window.innerHeight) / h) * 100);
+  if (pct > maxScroll) maxScroll = Math.min(pct, 100);
+}
+window.addEventListener('scroll', onScroll, { passive: true });
+
+/* ── EMAIL NOTIFICATION via Edge Function ────────────────────── */
+async function sendNotification(table, record) {
+  try {
+    await fetch(EDGE_FN, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', 'Authorization': 'Bearer ' + SB_KEY },
+      body: JSON.stringify({ table, record })
+    });
+  } catch (e) { console.warn('Notification error:', e.message); }
+}
+
+/* ── OPTIONAL AUTO-FORM CAPTURE (unchanged from v4) ──────────── */
+function attachFormCapture() {
+  if (window.FN_FORM_HANDLED) return;
+  document.querySelectorAll('form').forEach(form => {
+    if (form.dataset.fnCaptured) return;
+    form.dataset.fnCaptured = '1';
+    form.addEventListener('submit', async function (e) {
+      e.preventDefault();
+      const data = {};
+      new FormData(form).forEach((v, k) => { if (k && v) data[k] = v; });
+      if (Object.keys(data).length === 0) return;
+      data.source_page = window.location.pathname;
+      data.referrer    = document.referrer || 'direct';
+      data.utm_source  = new URLSearchParams(window.location.search).get('utm_source') || null;
+      try { data.session_id = localStorage.getItem('fn_sid') || null; } catch (err) { data.session_id = null; }
+      let table = 'contact_submissions';
+      const page = window.location.pathname;
+      if (page.includes('finance-checkup') || page.includes('finpulse')) table = 'finpulse_results';
+      else if (data.service_interest || data.preferred_time)             table = 'consultation_bookings';
+      else if (!data.name && !data.message && data.email)                 table = 'newsletter_signups';
+      try {
+        const { error } = await sb.from(table).insert(data);
+        if (error) console.warn('Auto-form capture error:', error.message);
+        else sendNotification(table, data);
+      } catch (err) { console.warn('Auto-form insert error:', err.message); }
+    });
+  });
+}
+
+/* ── MAIN TRACKER ────────────────────────────────────────────── */
+(async function () {
+  if (isBot()) return;
+
+  const pageStart = Date.now();
+  const visitId   = crypto.randomUUID();
+  const src       = getSource();
+
+  // 1) Save the visit IMMEDIATELY (no waiting for location)
+  const { error } = await sb.from('visitors').insert({
+    id:           visitId,
+    session_id:   getSession(),
+    page:         window.location.pathname + window.location.search,
+    page_title:   document.title,
+    referrer:     src.referrer,
+    source:       src.source,
+    utm_source:   src.utm_source,
+    utm_medium:   src.utm_medium,
+    utm_campaign: src.utm_campaign,
+    device:       getDevice(),
+    user_agent:   navigator.userAgent,
+    screen:       window.screen.width + 'x' + window.screen.height,
+    language:     navigator.language,
+  });
+  if (error) { console.warn('Visitor insert:', error.message); return; }
+
+  // 2) Add location as soon as it arrives
+  getGeo().then(geo => { if (geo) updateVisit(visitId, geo); });
+
+  // 3) Save scroll depth and time on page when the visitor leaves
+  let saved = false;
+  function saveExit() {
+    if (saved) return;
+    saved = true;
+    onScroll();
+    updateVisit(visitId, {
+      scroll_depth: maxScroll,
+      time_on_page: Math.round((Date.now() - pageStart) / 1000),
+    });
+  }
+  window.addEventListener('pagehide', saveExit);
+  document.addEventListener('visibilitychange', () => {
+    if (document.visibilityState === 'hidden') saveExit();
+    else saved = false; // visitor came back; allow a later save
+  });
+})();
+
+if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', attachFormCapture);
+else attachFormCapture();
+</script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=DM+Mono:wght@400;500&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="fn.css">
+
+</head>
+<body>
+<script>document.documentElement.classList.add("js");</script>
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=G-GZ1RDVHZZP" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="arr" viewBox="0 0 16 16"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-book" viewBox="0 0 24 24"><path d="M4 5.5A2.5 2.5 0 016.5 3H20v15H6.5A2.5 2.5 0 004 20.5v-15z"/><path d="M4 20.5A2.5 2.5 0 006.5 23H20M8 7.5h8M8 11h6"/></symbol>
+  <symbol id="i-ops" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M8 13h3M8 16.5h6"/></symbol>
+  <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V4M4 20h16"/><path d="M7.5 15l3.5-4 3 2.5 5-6"/></symbol>
+  <symbol id="i-data" viewBox="0 0 24 24"><ellipse cx="12" cy="5.5" rx="7.5" ry="2.5"/><path d="M4.5 5.5v6c0 1.4 3.4 2.5 7.5 2.5s7.5-1.1 7.5-2.5v-6M4.5 11.5v6c0 1.4 3.4 2.5 7.5 2.5s7.5-1.1 7.5-2.5v-6"/></symbol>
+  <symbol id="i-flow" viewBox="0 0 24 24"><rect x="3" y="3.5" width="6" height="6" rx="1.5"/><rect x="15" y="14.5" width="6" height="6" rx="1.5"/><path d="M9 6.5h4a3 3 0 013 3v5M6 9.5v5a3 3 0 003 3h6"/></symbol>
+  <symbol id="i-sop" viewBox="0 0 24 24"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4M9 12l1.5 1.5L13 11M9 17h6"/></symbol>
+  <symbol id="i-cal" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15.5" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4M8.5 14.5l2 2 4-4"/></symbol>
+  <symbol id="i-team" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.3"/><path d="M2.8 20c.8-3.5 3.3-5.3 6.2-5.3s5.4 1.8 6.2 5.3"/><circle cx="17.2" cy="9" r="2.6"/><path d="M16.4 14.6c2.5.3 4.2 2 4.8 5.2"/></symbol>
+  <symbol id="i-factory" viewBox="0 0 24 24"><path d="M3 21V10l5 3V10l5 3V6h3l1 4h4v11z"/><path d="M7 17h2M12 17h2M17 17h2"/></symbol>
+  <symbol id="i-store" viewBox="0 0 24 24"><path d="M4 9l1.5-5h13L20 9"/><path d="M4 9a2.7 2.7 0 005.3 0 2.7 2.7 0 005.4 0A2.7 2.7 0 0020 9M5 11v9h14v-9M10 20v-5h4v5"/></symbol>
+  <symbol id="i-truck" viewBox="0 0 24 24"><path d="M2.5 6h11v10h-11zM13.5 9.5H18l3 3.5V16h-7.5"/><circle cx="6.5" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/></symbol>
+  <symbol id="i-firm" viewBox="0 0 24 24"><path d="M3 9.5L12 4l9 5.5M5 10v8M9.5 10v8M14.5 10v8M19 10v8M3 20.5h18"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 4.5-3 8.2-7 10-4-1.8-7-5.5-7-10V6z"/><path d="M8.8 12l2.2 2.2 4.2-4.4"/></symbol>
+  <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.7 2.6 15.3 0 18M12 3c-2.6 2.7-2.6 15.3 0 18"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></symbol>
+  <symbol id="i-file" viewBox="0 0 24 24"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4M9 12h6M9 15.5h6M9 8.5h2"/></symbol>
+  <symbol id="i-cash" viewBox="0 0 24 24"><rect x="2.5" y="6" width="19" height="12" rx="2"/><circle cx="12" cy="12" r="2.6"/><path d="M6 9.5v5M18 9.5v5"/></symbol>
+  <symbol id="i-pulse" viewBox="0 0 24 24"><path d="M3 12h4l2.5-6 4 12 2.5-6H21"/></symbol>
+  <symbol id="i-code" viewBox="0 0 24 24"><path d="M8.5 7L3.5 12l5 5M15.5 7l5 5-5 5M13.5 4.5l-3 15"/></symbol>
+  <symbol id="i-lock" viewBox="0 0 24 24"><rect x="4.5" y="10.5" width="15" height="10" rx="2"/><path d="M8 10.5V7.5a4 4 0 018 0v3"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.5 6.5l8.5 6.5 8.5-6.5"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+</svg>
+<header class="fnx-h solid" id="fnx-h">
+  <div class="fnx-wrap fnx-in">
+    <a href="index.html" class="fnx-brand" aria-label="Finology Nexus home"><img src="finology-logo.png" alt="" width="38" height="38"><b>Finology <span>Nexus</span></b></a>
+    <ul class="fnx-menu"><li class="on"><a href="services.html">Services <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M2 3.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg></a><div class="fnx-drop"><a href="accounting.html"><b>Bookkeeping &amp; Accounting</b><span>Monthly bookkeeping, month-end close and overflow support</span></a><a href="financial-intelligence.html"><b>Financial Reporting &amp; Analysis</b><span>Management reports, analysis and forecasts</span></a><a href="data-extraction.html" class="on" aria-current="page"><b>Data Extraction</b><span>PDFs, statements and portals turned into clean data</span></a><a href="process-design.html"><b>Finance Setup &amp; Clean-up</b><span>Catch-up books, software setup and processes</span></a><a href="services.html" class="more"><b>Compare all services →</b></a></div></li><li><a href="Solutions.html">Tools <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M2 3.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg></a><div class="fnx-drop"><a href="finpulse.html"><b>FinPulse <span class="fnx-badge">Free</span></b><span>A 4-minute business health check</span></a><a href="cashmap.html"><b>CashMap</b><span>12-week cash flow forecast report</span></a><a href="automation.html"><b>Custom Tools &amp; AI Automation</b><span>Finance tools built around your business</span></a><a href="Solutions.html" class="more"><b>All tools →</b></a></div></li><li><a href="accounting.html#regions">Pricing </a></li><li><a href="aboutus.html">About <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M2 3.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg></a><div class="fnx-drop"><a href="aboutus.html"><b>Our Practice</b><span>The team and family practice behind our work</span></a><a href="brochure.html"><b>Brochure</b><span>A short booklet to read, print or share</span></a><a href="blog.html"><b>Insights</b><span>Articles on bookkeeping, reporting and finance operations</span></a></div></li><li><a href="contactus.html">Contact </a></li></ul>
+    <div class="fnx-right"><a href="contactus.html" class="fnx-cta">Book a call <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      <button class="fnx-burger" aria-label="Open menu" aria-expanded="false" aria-controls="fnx-panel"><i></i></button></div>
+  </div>
+  <nav class="fnx-panel" id="fnx-panel" aria-label="Mobile"><div class="grp on"><p>Services</p><a href="accounting.html">Bookkeeping &amp; Accounting</a><a href="financial-intelligence.html">Financial Reporting &amp; Analysis</a><a href="data-extraction.html" class="on">Data Extraction</a><a href="process-design.html">Finance Setup &amp; Clean-up</a><a href="services.html">All services</a></div><div class="grp"><p>Tools</p><a href="finpulse.html">FinPulse Free</a><a href="cashmap.html">CashMap</a><a href="automation.html">Custom Tools &amp; AI Automation</a><a href="Solutions.html">All tools</a></div><div class="grp"><p>Company</p><a href="aboutus.html">Our Practice</a><a href="brochure.html">Brochure</a><a href="blog.html">Insights</a><a href="accounting.html#regions">Pricing</a><a href="contactus.html">Contact</a></div><a href="contactus.html" class="fnx-cta">Book a call</a></nav>
+</header>
+<main>
+<section class="ph">
+  <div class="wrap ph-grid">
+    <div class="rv"><nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><i>/</i><a href="services.html">Services</a><i>/</i><b>Data Extraction</b></nav><div class="label">Data extraction</div><h1>Data stuck in documents, <em>turned into clean files</em></h1><p class="intro">We extract figures from PDFs, bank statements, invoices, financial filings and online portals, check them against the source, and deliver them in the format you need: CSV, Excel, or files ready to import into Xero or QuickBooks.</p><div class="ph-ctas"><a href="#start" class="btn btn-ink">Send a sample <svg><use href="#arr"/></svg></a><a href="#how" class="btn btn-ghost">How it works</a></div><div class="ph-points"><span>Checked against totals</span><span>NDA before access</span><span>One-off or scheduled</span></div></div>
+    <div class="rv"><div class="panel"><div class="panel-lbl"><span>From document to data</span><span>Illustrative</span></div>
+<div class="ba"><div class="doc"><div class="hd">Bank statement.pdf</div><div class="ln"></div><div class="ln m"></div><div class="ln s"></div><div class="ln"></div><div class="ln m"></div><div class="ln s"></div></div>
+<div class="arrow">→</div>
+<div class="doc" style="padding:0;overflow:hidden"><table class="table" style="font-size:11px"><thead><tr><th>Date</th><th>Payee</th><th class="r">Amount</th></tr></thead><tbody>
+<tr><td>02/11</td><td>Acme Ltd</td><td class="r">−1,240.00</td></tr><tr><td>03/11</td><td>Stripe</td><td class="r">3,915.60</td></tr><tr><td>05/11</td><td>Rent</td><td class="r">−2,100.00</td></tr></tbody></table></div></div>
+<ul class="kv" style="margin-top:16px"><li>Closing balance matches statement<b><span class="chip g">Checked</span></b></li><li>Duplicate lines<b><span class="chip g">None</span></b></li><li>Unreadable lines<b><span class="chip a">1 flagged</span></b></li></ul></div></div>
+  </div>
+</section><section class="sec "><div class="wrap"><div class="head-row rv"><div><div class="label">What we extract</div><h2 class="h2">If it's in a document, <em>we can structure it</em></h2></div><p class="intro">Common jobs are below. If yours isn't listed, send a sample and we'll tell you honestly whether we can help.</p></div><div class="grid g3"><div class="gc rv hov"><span class="ico"><svg><use href="#i-cash"/></svg></span><h3>Bank &amp; card statements</h3><p>PDF statements converted to clean transaction lists, ready for import or reconciliation.</p></div><div class="gc rv hov"><span class="ico"><svg><use href="#i-file"/></svg></span><h3>Invoices, bills &amp; receipts</h3><p>Supplier, date, amount, tax and line items captured into a structured file.</p></div><div class="gc rv hov"><span class="ico"><svg><use href="#i-chart"/></svg></span><h3>Financial statements &amp; filings</h3><p>Figures collected from annual reports, accounts and public filings into consistent tables.</p></div><div class="gc rv hov"><span class="ico"><svg><use href="#i-globe"/></svg></span><h3>Portal &amp; website data</h3><p>Data gathered from supplier portals, marketplaces or public sites, once or on a schedule.</p></div><div class="gc rv hov"><span class="ico"><svg><use href="#i-data"/></svg></span><h3>Spreadsheet consolidation</h3><p>Many workbooks in different layouts combined into one clean, consistent dataset.</p></div><div class="gc rv hov"><span class="ico"><svg><use href="#i-search"/></svg></span><h3>Research datasets</h3><p>Structured datasets built for analysis, models or due diligence, with sources recorded.</p></div></div></div></section><section class="sec dark" id="quality"><div class="wrap split"><div class="rv"><div class="label">Quality checks</div><h2 class="h2">Data you can <em>rely on</em></h2>
+<p class="intro" style="margin-top:18px">Extraction is only useful if the numbers are right. Every batch goes through the same checks before it reaches you.</p>
+<div style="margin-top:28px"><div class="label" style="margin-bottom:12px">Output formats</div><div class="grid g2" style="margin-top:6px"><div class="panel" style="padding:18px"><h3 style="font-size:15px;margin:0">CSV or Excel</h3></div><div class="panel" style="padding:18px"><h3 style="font-size:15px;margin:0">Xero or QuickBooks import files</h3></div><div class="panel" style="padding:18px"><h3 style="font-size:15px;margin:0">Google Sheets</h3></div><div class="panel" style="padding:18px"><h3 style="font-size:15px;margin:0">Database or API-ready files</h3></div></div></div></div>
+<ul class="checks rv"><li><span><b>Totals tie to the source.</b> Opening and closing balances, page totals and invoice totals are checked.</span></li><li><span><b>Duplicates removed.</b> Repeated lines and overlapping statement periods are caught.</span></li><li><span><b>Consistent formats.</b> Dates, currencies, signs and payee names standardised across every file.</span></li><li><span><b>Exceptions log.</b> Anything unreadable or uncertain is listed for you, never guessed.</span></li><li><span><b>A person reviews it.</b> Every batch is reviewed before delivery, not just run through software.</span></li></ul></div></section><section class="sec white" id="how"><div class="wrap"><div class="head-row rv"><div><div class="label">How it works</div><h2 class="h2">Sample first, <em>then scale</em></h2></div><p class="intro">You see the output on your own documents before committing to a larger job.</p></div><div class="steps rv"><div class="step"><div class="dot">1</div><h3>Send a sample</h3><p>A few representative documents and the format you need.</p></div><div class="step"><div class="dot">2</div><h3>Agree format &amp; checks</h3><p>We confirm the output layout, checks and a fixed quote.</p></div><div class="step"><div class="dot">3</div><h3>Extract &amp; validate</h3><p>We extract, run the checks and review every batch.</p></div><div class="step"><div class="dot">4</div><h3>Deliver</h3><p>Files delivered securely, as a one-off or on a regular schedule.</p></div></div></div></section><section class="sec"><div class="wrap split even"><div class="rv"><div class="label">Need it every month?</div><h2 class="h2">From a service <em>to your own tool</em></h2>
+<p class="intro" style="margin-top:18px">If you extract the same kind of document every month, we can build the process into a tool your team runs itself, with the same checks built in.</p>
+<p style="margin-top:24px"><a href="automation.html#custom-tools" class="btn btn-ghost">See custom tools <svg><use href="#arr"/></svg></a></p></div>
+<div class="panel rv"><div class="panel-lbl"><span>Example</span><span>Monthly</span></div><h3>Statement to import file</h3><p>Each month: PDFs dropped in a folder, transactions extracted, balances checked, and a Xero-ready import file produced for an accountant to approve.</p></div></div></section><section class="sec alt"><div class="wrap"><div class="head-row rv"><div><div class="label">Questions</div><h2 class="h2">Frequently asked <em>questions</em></h2></div><p class="intro">Send a sample and we'll answer the specifics for your documents.</p></div><div class="faq rv"><details><summary>What documents can you work with?</summary><p>Digital and scanned PDFs, images, spreadsheets, emails and web portals. Very poor scans may need manual entry, which we will flag in the quote.</p></details><details><summary>How do you keep the data accurate?</summary><p>We check totals and balances against the source, remove duplicates, standardise formats, and list anything uncertain in an exceptions log. A person reviews every batch.</p></details><details><summary>How is it priced?</summary><p>Per batch or per month, based on volume and complexity. We quote a fixed price after seeing a sample of your documents.</p></details><details><summary>What happens to our documents afterwards?</summary><p>We sign an NDA before receiving anything and delete working copies after delivery, unless you ask us to keep them for a recurring job.</p></details><details><summary>Can you extract data from websites?</summary><p>Yes, from public sites and portals you have access to, within their terms of use.</p></details></div></div></section><section class="sec alt" id="related"><div class="wrap"><div class="head-row rv"><div><div class="label">Works well with</div><h2 class="h2">Often used <em>together</em></h2></div><p class="intro">Each service stands on its own, and they connect when you need more than one.</p></div><div class="rel"><a href="accounting.html" class="rv"><small>Service</small><b>Bookkeeping &amp; Accounting</b><p>Extracted statements go straight into reconciled books.</p><span class="tlink">Explore</span></a><a href="automation.html" class="rv"><small>Tool</small><b>Custom Tools &amp; AI Automation</b><p>Turn a recurring extraction job into a tool your team runs.</p><span class="tlink">Explore</span></a><a href="financial-intelligence.html" class="rv"><small>Service</small><b>Financial Reporting &amp; Analysis</b><p>Use the clean data in reports, models and dashboards.</p><span class="tlink">Explore</span></a></div></div></section><section class="cta" id="start"><div class="wrap cta-grid">
+  <div class="rv"><div class="label">Get started</div><h2 class="h2">Send a sample. <em>We'll quote within a day.</em></h2><p class="intro">Tell us what documents you have and the format you need. No obligation.</p>
+    <ul class="clist"><li><b>Email</b><a href="mailto:info@finologynexus.com">info@finologynexus.com</a></li><li><b>Based in</b><span>Ahmedabad, India</span></li><li><b>Hours</b><span>Overlap with USA, UK, AU and UAE</span></li></ul>
+    <div class="alt-cta"><p><b>Not ready to talk?</b> Get a free score for your business in 4 minutes.</p><a href="finance-checkup.html" class="btn btn-gold">Run FinPulse</a></div>
+  </div>
+  <div class="form rv">
+  <h3>Request a data extraction quote</h3><p class="sub">No client data needed at this stage.</p>
+  <form id="lead-form" data-fn-form="data-extraction" novalidate>
+    <div class="fg">
+      <div class="fd"><label for="f-name">Name</label><input id="f-name" name="name" autocomplete="name" required></div>
+      <div class="fd"><label for="f-email">Work email</label><input id="f-email" name="email" type="email" autocomplete="email" required></div>
+      <div class="fd"><label for="f-company">Company</label><input id="f-company" name="company" autocomplete="organization"></div>
+      <div class="fd"><label for="f-country">Country</label><select id="f-country" name="country" required><option value="">Select</option><option>United States</option><option>United Kingdom</option><option>Australia</option><option>United Arab Emirates</option><option>India</option><option>Other</option></select></div>
+      
+      <div class="fd full"><label for="f-interest">I'm interested in</label><select id="f-interest" name="interest"><option>Bookkeeping &amp; accounting (free pilot file)</option><option>Financial reporting &amp; analysis</option><option selected>Data extraction</option><option>Finance setup or clean-up project</option><option>CashMap cash flow forecast</option><option>A custom tool or automation</option><option>Something else</option></select></div>
+      <div class="fd full"><label for="f-message">A little about your needs (optional)</label><textarea id="f-message" name="message" placeholder="For example: software, volume, deadlines"></textarea></div>
+      <div class="hp" aria-hidden="true"><label for="f-website">Website</label><input id="f-website" name="website" tabindex="-1" autocomplete="off"></div>
+    </div>
+    <div class="ffoot"><small>We only use your details to reply to you.</small><button type="submit" class="btn btn-ink">Send request <svg><use href="#arr"/></svg></button></div>
+    <div class="status" role="status" aria-live="polite"></div>
+  </form>
+</div>
+</div></section>
+</main>
+<footer class="fnx-f">
+  <div class="fnx-wrap">
+    <div class="fnx-ft">
+      <div class="fnx-about">
+        <a href="index.html" class="fnx-brand"><img src="Finology Nexus Logo.png" alt="" width="36" height="36" onerror="this.onerror=null;this.src='finology-logo.png'"><b>Finology <span>Nexus</span></b></a>
+        <p>Bookkeeping, reporting, data extraction and finance tools for accounting firms and businesses worldwide.</p>
+        <div class="fnx-soc">
+          <a href="https://www.linkedin.com/company/finology-nexus/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M4.98 3.5a2.5 2.5 0 11-.02 5 2.5 2.5 0 01.02-5zM3 9h4v12H3zM9 9h3.8v1.7h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1V21h-4v-5.5c0-1.3-.03-3-1.83-3-1.83 0-2.12 1.43-2.12 2.9V21H9z"/></svg></a>
+          <a href="https://x.com/FinologyN57162" target="_blank" rel="noopener" aria-label="X"><svg viewBox="0 0 24 24"><path d="M17.5 3h3l-6.6 7.5L21.7 21h-6.1l-4.8-6.2L5.3 21h-3l7.1-8.1L2 3h6.2l4.3 5.7L17.5 3zm-1 16.2h1.7L7.6 4.7H5.8l10.7 14.5z"/></svg></a>
+          <a href="mailto:info@finologynexus.com" aria-label="Email"><svg viewBox="0 0 24 24"><path d="M3 5h18v14H3zM4 6.5l8 6.5 8-6.5" fill="none" stroke="rgba(255,255,255,.75)" stroke-width="1.7"/></svg></a>
+        </div>
+      </div>
+      <div><h4>Services</h4><ul><li><a href="accounting.html">Bookkeeping &amp; Accounting</a></li><li><a href="financial-intelligence.html">Reporting &amp; Analysis</a></li><li><a href="data-extraction.html">Data Extraction</a></li><li><a href="process-design.html">Finance Setup &amp; Clean-up</a></li><li><a href="services.html">All services</a></li></ul></div>
+      <div><h4>Tools</h4><ul><li><a href="finpulse.html">FinPulse (free)</a></li><li><a href="cashmap.html">CashMap</a></li><li><a href="automation.html">Custom tools</a></li><li><a href="Solutions.html">All tools</a></li></ul></div>
+      <div><h4>Bookkeeping</h4><ul><li><a href="accounting.html?region=us">USA</a></li><li><a href="accounting.html?region=uk">United Kingdom</a></li><li><a href="accounting.html?region=au">Australia</a></li><li><a href="accounting.html?region=uae">UAE</a></li><li><a href="accounting.html#pilot">Free pilot file</a></li></ul></div>
+      <div><h4>Company</h4><ul><li><a href="aboutus.html">About</a></li><li><a href="brochure.html">Brochure</a></li><li><a href="blog.html">Insights</a></li><li><a href="contactus.html">Contact</a></li><li><a href="privacypolicy.html">Privacy</a></li><li><a href="termsofservice.html">Terms</a></li></ul></div>
+    </div>
+    <div class="fnx-fb"><span>© 2026 Finology Nexus · Ahmedabad, India</span><a href="mailto:info@finologynexus.com">info@finologynexus.com</a></div>
+  </div>
+</footer>
+<script src="fn.js"></script>
+</body>
+</html>

@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Custom Finance Tools &amp; AI Automation | Finology Nexus</title>
+  <meta name="description" content="Reconciliation, bill capture and reporting automation, plus custom finance tools built in Python. An accountant reviews every result. Your data stays yours.">
+  <meta name="author" content="Finology Nexus">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+  <link rel="canonical" href="https://www.finologynexus.com/automation.html">
+  <link rel="icon" type="image/png" href="finology-logofavicon.png">
+  <meta name="theme-color" content="#0e1a28">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Finology Nexus">
+  <meta property="og:title" content="Custom Finance Tools &amp; AI Automation | Finology Nexus">
+  <meta property="og:description" content="Reconciliation, bill capture and reporting automation, plus custom finance tools built in Python. An accountant reviews every result. Your data stays yours.">
+  <meta property="og:url" content="https://www.finologynexus.com/automation.html">
+  <meta property="og:image" content="https://www.finologynexus.com/finology-logo.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@FinologyN57162">
+  <script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "AccountingService",
+   "@id": "https://www.finologynexus.com/#organization",
+   "name": "Finology Nexus",
+   "url": "https://www.finologynexus.com/",
+   "logo": "https://www.finologynexus.com/finology-logo.png",
+   "email": "info@finologynexus.com",
+   "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Ahmedabad",
+    "addressRegion": "Gujarat",
+    "addressCountry": "IN"
+   },
+   "sameAs": [
+    "https://www.linkedin.com/company/finology-nexus/",
+    "https://x.com/FinologyN57162"
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Do we need to change our accounting software?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. We build around Xero, QuickBooks, Zoho Books, Tally, Excel and the exports you already use."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Will AI make changes to our books?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Automation and AI only prepare and suggest. A qualified person reviews and approves every result."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Who owns the tools you build?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "You do. We hand over the code and documentation at the end of the project."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How much does a custom tool cost?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It depends on the task. After a short scoping call we give a fixed quote in writing."
+     }
+    }
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://www.finologynexus.com/index.html"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Tools",
+     "item": "https://www.finologynexus.com/Solutions.html"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Custom Tools & AI Automation",
+     "item": "https://www.finologynexus.com/automation.html"
+    }
+   ]
+  }
+ ]
+}
+  </script>
+  <script>window.FN_FORM_HANDLED = true;</script>
+  <!-- Google Tag Manager -->
+  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+  new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+  j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+  'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+  })(window,document,'script','dataLayer','G-GZ1RDVHZZP');</script>
+  <!-- End Google Tag Manager -->
+
+  <!-- Microsoft Clarity -->
+  <script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+      c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+      t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+      y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window,document,"clarity","script","s1b20qvd2s");
+  </script>
+
+<!-- ================================================================
+     FINOLOGY NEXUS · UNIVERSAL SNIPPET v5
+     Replaces v4. Paste just before </head> on EVERY page.
+     ALSO DELETE from every page (near </body>):
+       - the <script> containing "async function trackVisit()"
+       - the <script> containing "(async function () { function getSession()"
+     Requires supabase-visitors-fix.sql to have been run once.
+     ================================================================ -->
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script>
+/* ── CONFIG ──────────────────────────────────────────────────── */
+const SB_URL  = 'https://bsloiodfgwdvnxrrefsz.supabase.co';
+const SB_KEY  = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImJzbG9pb2RmZ3dkdm54cnJlZnN6Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3NjU1NDQ5MDcsImV4cCI6MjA4MTEyMDkwN30.Et_i7L3RMM4l4_aqLndNWW--cZJ0uYRHmHa0hAhe9Ug';
+const EDGE_FN = 'https://bsloiodfgwdvnxrrefsz.supabase.co/functions/v1/send-notification';
+const sb = supabase.createClient(SB_URL, SB_KEY);
+
+/* ── SESSION ─────────────────────────────────────────────────── */
+function getSession() {
+  const now = Date.now(), idle = 30 * 60 * 1000;
+  let sid = null, last = 0;
+  try {
+    sid  = localStorage.getItem('fn_sid');
+    last = parseInt(localStorage.getItem('fn_sid_t') || '0');
+    if (!sid || now - last > idle) { sid = crypto.randomUUID(); localStorage.setItem('fn_sid', sid); }
+    localStorage.setItem('fn_sid_t', now);
+  } catch (e) { sid = sid || crypto.randomUUID(); }
+  return sid;
+}
+
+/* ── SOURCE DETECTION ────────────────────────────────────────── */
+function getSource() {
+  const p = new URLSearchParams(window.location.search);
+  let source = p.get('utm_source') || 'organic';
+  const ref = document.referrer || '';
+  if (!p.get('utm_source') && ref) {
+    try {
+      const h = new URL(ref).hostname.replace('www.', '');
+      if (h.includes('google'))                               source = 'google';
+      else if (h.includes('linkedin'))                        source = 'linkedin';
+      else if (h.includes('instagram'))                       source = 'instagram';
+      else if (h.includes('facebook'))                        source = 'facebook';
+      else if (h.includes('twitter') || h.includes('x.com')) source = 'twitter';
+      else if (h.includes('youtube'))                         source = 'youtube';
+      else source = h;
+    } catch (e) {}
+  }
+  return {
+    source,
+    utm_source:   p.get('utm_source')   || null,
+    utm_medium:   p.get('utm_medium')   || null,
+    utm_campaign: p.get('utm_campaign') || null,
+    referrer:     ref || 'direct',
+  };
+}
+
+/* ── DEVICE ──────────────────────────────────────────────────── */
+function getDevice() {
+  const ua = navigator.userAgent;
+  if (/tablet|ipad/i.test(ua))           return 'tablet';
+  if (/mobile|iphone|android/i.test(ua)) return 'mobile';
+  return 'desktop';
+}
+
+/* ── BOT FILTER ──────────────────────────────────────────────── */
+function isBot() {
+  return /bot|crawler|spider|googlebot|bingbot|slurp|duckduck|baidu|yandex|dataprovider|applebot|headless/i
+    .test(navigator.userAgent);
+}
+
+/* ── GEO (two providers, short timeouts) ─────────────────────── */
+async function getGeo() {
+  try {
+    const r = await fetch('https://api.ipapi.is/', { signal: AbortSignal.timeout(3500) });
+    const d = await r.json();
+    if (d && d.location) return {
+      country: d.location.country || null, country_code: d.location.country_code || null,
+      city: d.location.city || null, region: d.location.state || null,
+    };
+  } catch (e) {}
+  try {
+    const r2 = await fetch('https://ipapi.co/json/', { signal: AbortSignal.timeout(3000) });
+    const d2 = await r2.json();
+    if (d2 && !d2.error) return {
+      country: d2.country_name || null, country_code: d2.country_code || null,
+      city: d2.city || null, region: d2.region || null,
+    };
+  } catch (e) {}
+  return null;
+}
+
+/* ── UPDATE VISIT (RPC; keepalive survives page close) ───────── */
+function updateVisit(id, data) {
+  return fetch(SB_URL + '/rest/v1/rpc/update_visit', {
+    method: 'POST',
+    keepalive: true,
+    headers: { 'apikey': SB_KEY, 'Authorization': 'Bearer ' + SB_KEY, 'Content-Type': 'application/json' },
+    body: JSON.stringify({ p_id: id, p_data: data }),
+  }).catch(() => {});
+}
+
+/* ── SCROLL TRACKING ─────────────────────────────────────────── */
+let maxScroll = 0;
+function onScroll() {
+  const h = document.documentElement.scrollHeight || 1;
+  const pct = Math.round(((window.scrollY + window.innerHeight) / h) * 100);
+  if (pct > maxScroll) maxScroll = Math.min(pct, 100);
+}
+window.addEventListener('scroll', onScroll, { passive: true });
+
+/* ── EMAIL NOTIFICATION via Edge Function ────────────────────── */
+async function sendNotification(table, record) {
+  try {
+    await fetch(EDGE_FN, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', 'Authorization': 'Bearer ' + SB_KEY },
+      body: JSON.stringify({ table, record })
+    });
+  } catch (e) { console.warn('Notification error:', e.message); }
+}
+
+/* ── OPTIONAL AUTO-FORM CAPTURE (unchanged from v4) ──────────── */
+function attachFormCapture() {
+  if (window.FN_FORM_HANDLED) return;
+  document.querySelectorAll('form').forEach(form => {
+    if (form.dataset.fnCaptured) return;
+    form.dataset.fnCaptured = '1';
+    form.addEventListener('submit', async function (e) {
+      e.preventDefault();
+      const data = {};
+      new FormData(form).forEach((v, k) => { if (k && v) data[k] = v; });
+      if (Object.keys(data).length === 0) return;
+      data.source_page = window.location.pathname;
+      data.referrer    = document.referrer || 'direct';
+      data.utm_source  = new URLSearchParams(window.location.search).get('utm_source') || null;
+      try { data.session_id = localStorage.getItem('fn_sid') || null; } catch (err) { data.session_id = null; }
+      let table = 'contact_submissions';
+      const page = window.location.pathname;
+      if (page.includes('finance-checkup') || page.includes('finpulse')) table = 'finpulse_results';
+      else if (data.service_interest || data.preferred_time)             table = 'consultation_bookings';
+      else if (!data.name && !data.message && data.email)                 table = 'newsletter_signups';
+      try {
+        const { error } = await sb.from(table).insert(data);
+        if (error) console.warn('Auto-form capture error:', error.message);
+        else sendNotification(table, data);
+      } catch (err) { console.warn('Auto-form insert error:', err.message); }
+    });
+  });
+}
+
+/* ── MAIN TRACKER ────────────────────────────────────────────── */
+(async function () {
+  if (isBot()) return;
+
+  const pageStart = Date.now();
+  const visitId   = crypto.randomUUID();
+  const src       = getSource();
+
+  // 1) Save the visit IMMEDIATELY (no waiting for location)
+  const { error } = await sb.from('visitors').insert({
+    id:           visitId,
+    session_id:   getSession(),
+    page:         window.location.pathname + window.location.search,
+    page_title:   document.title,
+    referrer:     src.referrer,
+    source:       src.source,
+    utm_source:   src.utm_source,
+    utm_medium:   src.utm_medium,
+    utm_campaign: src.utm_campaign,
+    device:       getDevice(),
+    user_agent:   navigator.userAgent,
+    screen:       window.screen.width + 'x' + window.screen.height,
+    language:     navigator.language,
+  });
+  if (error) { console.warn('Visitor insert:', error.message); return; }
+
+  // 2) Add location as soon as it arrives
+  getGeo().then(geo => { if (geo) updateVisit(visitId, geo); });
+
+  // 3) Save scroll depth and time on page when the visitor leaves
+  let saved = false;
+  function saveExit() {
+    if (saved) return;
+    saved = true;
+    onScroll();
+    updateVisit(visitId, {
+      scroll_depth: maxScroll,
+      time_on_page: Math.round((Date.now() - pageStart) / 1000),
+    });
+  }
+  window.addEventListener('pagehide', saveExit);
+  document.addEventListener('visibilitychange', () => {
+    if (document.visibilityState === 'hidden') saveExit();
+    else saved = false; // visitor came back; allow a later save
+  });
+})();
+
+if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', attachFormCapture);
+else attachFormCapture();
+</script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=DM+Mono:wght@400;500&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="fn.css">
+
+</head>
+<body>
+<script>document.documentElement.classList.add("js");</script>
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=G-GZ1RDVHZZP" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="arr" viewBox="0 0 16 16"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-book" viewBox="0 0 24 24"><path d="M4 5.5A2.5 2.5 0 016.5 3H20v15H6.5A2.5 2.5 0 004 20.5v-15z"/><path d="M4 20.5A2.5 2.5 0 006.5 23H20M8 7.5h8M8 11h6"/></symbol>
+  <symbol id="i-ops" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M8 13h3M8 16.5h6"/></symbol>
+  <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V4M4 20h16"/><path d="M7.5 15l3.5-4 3 2.5 5-6"/></symbol>
+  <symbol id="i-data" viewBox="0 0 24 24"><ellipse cx="12" cy="5.5" rx="7.5" ry="2.5"/><path d="M4.5 5.5v6c0 1.4 3.4 2.5 7.5 2.5s7.5-1.1 7.5-2.5v-6M4.5 11.5v6c0 1.4 3.4 2.5 7.5 2.5s7.5-1.1 7.5-2.5v-6"/></symbol>
+  <symbol id="i-flow" viewBox="0 0 24 24"><rect x="3" y="3.5" width="6" height="6" rx="1.5"/><rect x="15" y="14.5" width="6" height="6" rx="1.5"/><path d="M9 6.5h4a3 3 0 013 3v5M6 9.5v5a3 3 0 003 3h6"/></symbol>
+  <symbol id="i-sop" viewBox="0 0 24 24"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4M9 12l1.5 1.5L13 11M9 17h6"/></symbol>
+  <symbol id="i-cal" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15.5" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4M8.5 14.5l2 2 4-4"/></symbol>
+  <symbol id="i-team" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.3"/><path d="M2.8 20c.8-3.5 3.3-5.3 6.2-5.3s5.4 1.8 6.2 5.3"/><circle cx="17.2" cy="9" r="2.6"/><path d="M16.4 14.6c2.5.3 4.2 2 4.8 5.2"/></symbol>
+  <symbol id="i-factory" viewBox="0 0 24 24"><path d="M3 21V10l5 3V10l5 3V6h3l1 4h4v11z"/><path d="M7 17h2M12 17h2M17 17h2"/></symbol>
+  <symbol id="i-store" viewBox="0 0 24 24"><path d="M4 9l1.5-5h13L20 9"/><path d="M4 9a2.7 2.7 0 005.3 0 2.7 2.7 0 005.4 0A2.7 2.7 0 0020 9M5 11v9h14v-9M10 20v-5h4v5"/></symbol>
+  <symbol id="i-truck" viewBox="0 0 24 24"><path d="M2.5 6h11v10h-11zM13.5 9.5H18l3 3.5V16h-7.5"/><circle cx="6.5" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/></symbol>
+  <symbol id="i-firm" viewBox="0 0 24 24"><path d="M3 9.5L12 4l9 5.5M5 10v8M9.5 10v8M14.5 10v8M19 10v8M3 20.5h18"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 4.5-3 8.2-7 10-4-1.8-7-5.5-7-10V6z"/><path d="M8.8 12l2.2 2.2 4.2-4.4"/></symbol>
+  <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.7 2.6 15.3 0 18M12 3c-2.6 2.7-2.6 15.3 0 18"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></symbol>
+  <symbol id="i-file" viewBox="0 0 24 24"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4M9 12h6M9 15.5h6M9 8.5h2"/></symbol>
+  <symbol id="i-cash" viewBox="0 0 24 24"><rect x="2.5" y="6" width="19" height="12" rx="2"/><circle cx="12" cy="12" r="2.6"/><path d="M6 9.5v5M18 9.5v5"/></symbol>
+  <symbol id="i-pulse" viewBox="0 0 24 24"><path d="M3 12h4l2.5-6 4 12 2.5-6H21"/></symbol>
+  <symbol id="i-code" viewBox="0 0 24 24"><path d="M8.5 7L3.5 12l5 5M15.5 7l5 5-5 5M13.5 4.5l-3 15"/></symbol>
+  <symbol id="i-lock" viewBox="0 0 24 24"><rect x="4.5" y="10.5" width="15" height="10" rx="2"/><path d="M8 10.5V7.5a4 4 0 018 0v3"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.5 6.5l8.5 6.5 8.5-6.5"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+</svg>
+<header class="fnx-h solid" id="fnx-h">
+  <div class="fnx-wrap fnx-in">
+    <a href="index.html" class="fnx-brand" aria-label="Finology Nexus home"><img src="finology-logo.png" alt="" width="38" height="38"><b>Finology <span>Nexus</span></b></a>
+    <ul class="fnx-menu"><li><a href="services.html">Services <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M2 3.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg></a><div class="fnx-drop"><a href="accounting.html"><b>Bookkeeping &amp; Accounting</b><span>Monthly bookkeeping, month-end close and overflow support</span></a><a href="financial-intelligence.html"><b>Financial Reporting &amp; Analysis</b><span>Management reports, analysis and forecasts</span></a><a href="data-extraction.html"><b>Data Extraction</b><span>PDFs, statements and portals turned into clean data</span></a><a href="process-design.html"><b>Finance Setup &amp; Clean-up</b><span>Catch-up books, software setup and processes</span></a><a href="services.html" class="more"><b>Compare all services →</b></a></div></li><li class="on"><a href="Solutions.html">Tools <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M2 3.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg></a><div class="fnx-drop"><a href="finpulse.html"><b>FinPulse <span class="fnx-badge">Free</span></b><span>A 4-minute business health check</span></a><a href="cashmap.html"><b>CashMap</b><span>12-week cash flow forecast report</span></a><a href="automation.html" class="on" aria-current="page"><b>Custom Tools &amp; AI Automation</b><span>Finance tools built around your business</span></a><a href="Solutions.html" class="more"><b>All tools →</b></a></div></li><li><a href="accounting.html#regions">Pricing </a></li><li><a href="aboutus.html">About <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M2 3.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg></a><div class="fnx-drop"><a href="aboutus.html"><b>Our Practice</b><span>The team and family practice behind our work</span></a><a href="brochure.html"><b>Brochure</b><span>A short booklet to read, print or share</span></a><a href="blog.html"><b>Insights</b><span>Articles on bookkeeping, reporting and finance operations</span></a></div></li><li><a href="contactus.html">Contact </a></li></ul>
+    <div class="fnx-right"><a href="contactus.html" class="fnx-cta">Book a call <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      <button class="fnx-burger" aria-label="Open menu" aria-expanded="false" aria-controls="fnx-panel"><i></i></button></div>
+  </div>
+  <nav class="fnx-panel" id="fnx-panel" aria-label="Mobile"><div class="grp"><p>Services</p><a href="accounting.html">Bookkeeping &amp; Accounting</a><a href="financial-intelligence.html">Financial Reporting &amp; Analysis</a><a href="data-extraction.html">Data Extraction</a><a href="process-design.html">Finance Setup &amp; Clean-up</a><a href="services.html">All services</a></div><div class="grp on"><p>Tools</p><a href="finpulse.html">FinPulse Free</a><a href="cashmap.html">CashMap</a><a href="automation.html" class="on">Custom Tools &amp; AI Automation</a><a href="Solutions.html">All tools</a></div><div class="grp"><p>Company</p><a href="aboutus.html">Our Practice</a><a href="brochure.html">Brochure</a><a href="blog.html">Insights</a><a href="accounting.html#regions">Pricing</a><a href="contactus.html">Contact</a></div><a href="contactus.html" class="fnx-cta">Book a call</a></nav>
+</header>
+<main>
+<section class="ph">
+  <div class="wrap ph-grid">
+    <div class="rv"><nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><i>/</i><a href="Solutions.html">Tools</a><i>/</i><b>Custom Tools &amp; AI Automation</b></nav><div class="label">Custom tools &amp; AI automation</div><h1>Less manual work, <em>with an accountant on every result</em></h1><p class="intro">We automate repetitive finance work and build tools around the way your business works, using Python, rules and AI where it helps. Nothing goes into your books until a qualified person has reviewed it.</p><div class="ph-ctas"><a href="#custom-tools" class="btn btn-ink">Discuss a custom tool <svg><use href="#arr"/></svg></a><a href="#reconciliation" class="btn btn-ghost">See an example</a></div><div class="ph-points"><span>A person reviews every result</span><span>Data stays in your systems</span><span>NDA before access</span></div></div>
+    <div class="rv"><div class="panel"><div class="panel-lbl"><span>Example workflow</span><span>Illustrative</span></div><h3>Bank reconciliation</h3>
+<div class="flowline"><span>Collect</span><i>→</i><span>Clean</span><i>→</i><span>Match</span><i>→</i><span class="hl">Accountant review</span><i>→</i><span>Post</span></div>
+<ul class="exc"><li>Bill #4471 · exact amount and reference<span class="chip g">Matched</span></li><li>Stripe payout · 6 invoices<span class="chip g">Matched</span></li><li>J Smith Trading · similar name<span class="chip b">Suggested</span></li><li>Possible duplicate payment<span class="chip a">Review</span></li></ul></div></div>
+  </div>
+</section><section class="sec white" id="reconciliation"><div class="wrap"><div class="head-row rv"><div><div class="label">Example · Bank reconciliation</div><h2 class="h2">How we automate a reconciliation, <em>step by step</em></h2></div><p class="intro">Automation handles the repetitive matching. An accountant reviews every exception and signs off.</p></div><div class="pipe rv" style="display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-bottom:20px"><div class="panel" style="padding:18px"><div class="panel-lbl" style="margin-bottom:8px"><span>01 · Collect</span></div><h3 style="font-size:16px">Bank data in</h3><p style="font-size:13px">Bank feeds, or PDF and CSV statements when there is no feed.</p></div><div class="panel" style="padding:18px"><div class="panel-lbl" style="margin-bottom:8px"><span>02 · Clean</span></div><h3 style="font-size:16px">Extract &amp; standardise</h3><p style="font-size:13px">Dates, amounts and payee names standardised.</p></div><div class="panel" style="padding:18px"><div class="panel-lbl" style="margin-bottom:8px"><span>03 · Match</span></div><h3 style="font-size:16px">Rule-based and AI-assisted matching</h3><p style="font-size:13px">Lines matched to invoices, bills and ledger entries using your rules.</p></div><div class="panel" style="padding:18px;background:var(--navy);border-color:var(--navy)"><div class="panel-lbl" style="margin-bottom:8px;color:var(--gold-2)"><span>04 · Review</span></div><h3 style="font-size:16px;color:#fff">Accountant checks exceptions</h3><p style="font-size:13px;color:rgba(255,255,255,.6)">Anything unmatched or unusual goes to a person.</p></div><div class="panel" style="padding:18px"><div class="panel-lbl" style="margin-bottom:8px"><span>05 · Post</span></div><h3 style="font-size:16px">Post &amp; report</h3><p style="font-size:13px">Approved entries posted, with a short summary for you.</p></div></div><div class="tablewrap rv"><table class="table"><thead><tr><th>Bank line</th><th>Matched to</th><th>Rule</th><th class="r">Amount</th><th>Status</th></tr></thead><tbody>
+<tr><td>ACME SUPPLIES LTD</td><td>Bill #4471</td><td>Exact amount and reference</td><td class="r">−1,240.00</td><td><span class="chip g">Matched</span></td></tr>
+<tr><td>STRIPE PAYOUT</td><td>6 sales invoices</td><td>Batch total</td><td class="r">3,915.60</td><td><span class="chip g">Matched</span></td></tr>
+<tr><td>J SMITH TRADING</td><td>INV-1032</td><td>Similar name, same amount</td><td class="r">860.00</td><td><span class="chip b">Suggested</span></td></tr>
+<tr><td>ACME SUPPLIES LTD</td><td>Bill #4471</td><td>Paid twice?</td><td class="r">−1,240.00</td><td><span class="chip a">Review</span></td></tr>
+<tr><td>CARD 4821 · AMAZON</td><td>No receipt</td><td>Receipt missing</td><td class="r">−89.99</td><td><span class="chip a">Query</span></td></tr></tbody></table></div>
+<p class="note rv">Illustrative example. Matched lines are prepared for posting; suggestions and flags wait for an accountant's decision.</p></div></section><section class="sec dark"><div class="wrap"><div class="head-row rv"><div><div class="label">Other workflows</div><h2 class="h2">What else <em>we automate</em></h2></div><p class="intro">Every workflow is split clearly between what the automation does and what a person checks.</p></div><div class="grid g2"><div class="gc rv hov"><span class="ico"><svg><use href="#i-file"/></svg></span><h3>Supplier bill capture</h3><p>Bills read from email or PDF, checked against purchase orders and queued for approval.</p><ul><li>Automated: reading, coding suggestions, PO match</li><li>A person checks: approval and anything unmatched</li></ul></div><div class="gc rv hov"><span class="ico"><svg><use href="#i-team"/></svg></span><h3>Customer collections</h3><p>Overdue invoices trigger polite reminders, and a weekly list shows who needs a call.</p><ul><li>Automated: ageing, reminder emails, call list</li><li>A person checks: tone, disputes and exceptions</li></ul></div><div class="gc rv hov"><span class="ico"><svg><use href="#i-cal"/></svg></span><h3>Month-end close</h3><p>A tracked checklist with automatic balance checks, so the close runs the same way each month.</p><ul><li>Automated: checklist, balance and variance checks</li><li>A person checks: judgements and sign-off</li></ul></div><div class="gc rv hov"><span class="ico"><svg><use href="#i-chart"/></svg></span><h3>Report pack generation</h3><p>Management reports produced from ledger exports in the same format every month.</p><ul><li>Automated: data pull, tables and charts</li><li>A person checks: numbers and commentary</li></ul></div></div></div></section><section class="sec " id="custom-tools"><div class="wrap"><div class="head-row rv"><div><div class="label">Custom tools</div><h2 class="h2">Built around <em>the way you work</em></h2></div><p class="intro">Examples of what we've built, and ideas for what we can build for you.</p></div><div class="custom rv" style="grid-column:auto"><div><small>Custom tools</small><h3>Need something specific? We'll build it for your business.</h3>
+<p>Calculators, trackers, dashboards and automations built in Python around your data and the way you work. You tell us the problem, we scope it in writing, build it and hand it over with documentation.</p><a href="#contact" class="btn btn-ink">Discuss a custom tool <svg><use href="#arr"/></svg></a></div>
+<div class="ex"><div class="exc2"><span>Example build · Python</span><b>Personal finance tracker</b><p>Turns raw transactions into categorised, clear reports. The same approach powers business tools.</p></div>
+<div class="exc2"><span>Built by us · Live</span><b>FinPulse health check</b><p>Scores a business on profit, cash flow and risk. <a href="finance-checkup.html" class="tlink" style="font-size:10.5px">Try it</a></p></div>
+<div class="exc2 ask"><span>Your idea</span><b>Built around your workflow</b><p>Reconciliation helpers, report generators, invoice readers and more.</p></div></div></div><div style="margin-top:16px"><div class="grid g4"><div class="gc rv hov"><h3>Statement to import file</h3><p>PDF statements turned into Xero or QuickBooks import files, with balances checked.</p></div><div class="gc rv hov"><h3>Report generator</h3><p>Monthly packs built from ledger exports in one click, in your format.</p></div><div class="gc rv hov"><h3>Pricing or margin calculator</h3><p>A simple tool your team uses to quote consistently and protect margin.</p></div><div class="gc rv hov"><h3>Client dashboard</h3><p>An Excel or Power BI view of the numbers your clients ask about most.</p></div></div></div></div></section><section class="sec alt"><div class="wrap split"><div class="rv"><div class="label">AI and your data</div><h2 class="h2">Careful with AI, <em>by design</em></h2>
+<p class="intro" style="margin-top:18px">Accounting firms are right to be cautious about AI near client data. This is how we use it, and how we don't.</p></div>
+<ul class="checks rv"><li><span><b>A person reviews every result.</b> AI and automation suggest; an accountant decides. Nothing posts to your books without review.</span></li><li><span><b>Data stays in your systems.</b> We work inside your software and approved exports. No uploading client files to public AI tools.</span></li><li><span><b>NDA before any access.</b> Signed before we see a single record.</span></li><li><span><b>Your data is never used to train AI.</b> We only use services that don't train on your data, and only where you agree.</span></li><li><span><b>Documented and transferable.</b> Every script and tool is documented and handed over, so you're never locked in.</span></li></ul></div></section><section class="sec white"><div class="wrap"><div class="head-row rv"><div><div class="label">How a build works</div><h2 class="h2">Scoped, built, <em>handed over</em></h2></div><p class="intro">Fixed quote after scoping. You own what we build.</p></div><div class="steps rv"><div class="step"><div class="dot">1</div><h3>Describe the task</h3><p>Show us the manual process and where it hurts.</p></div><div class="step"><div class="dot">2</div><h3>Scope &amp; quote</h3><p>A written scope, a fixed price and an NDA.</p></div><div class="step"><div class="dot">3</div><h3>Build &amp; test</h3><p>We build it and test it on your real data with you.</p></div><div class="step"><div class="dot">4</div><h3>Handover</h3><p>Documentation, a walkthrough, and optional ongoing support.</p></div></div></div></section><section class="sec "><div class="wrap"><div class="head-row rv"><div><div class="label">Questions</div><h2 class="h2">Frequently asked <em>questions</em></h2></div><p class="intro">Describe your task and we'll tell you honestly whether it's worth automating.</p></div><div class="faq rv"><details><summary>Do we need to change our accounting software?</summary><p>No. We build around Xero, QuickBooks, Zoho Books, Tally, Excel and the exports you already use.</p></details><details><summary>Will AI make changes to our books?</summary><p>No. Automation and AI only prepare and suggest. A qualified person reviews and approves every result.</p></details><details><summary>Who owns the tools you build?</summary><p>You do. We hand over the code and documentation at the end of the project.</p></details><details><summary>How much does a custom tool cost?</summary><p>It depends on the task. After a short scoping call we give a fixed quote in writing.</p></details></div></div></section><section class="sec alt" id="related"><div class="wrap"><div class="head-row rv"><div><div class="label">Works well with</div><h2 class="h2">Often used <em>together</em></h2></div><p class="intro">Each service stands on its own, and they connect when you need more than one.</p></div><div class="rel"><a href="data-extraction.html" class="rv"><small>Service</small><b>Data Extraction</b><p>Need data pulled once rather than a tool? We can do the extraction for you.</p><span class="tlink">Explore</span></a><a href="accounting.html" class="rv"><small>Service</small><b>Bookkeeping &amp; Accounting</b><p>Automation works best on books kept clean every month.</p><span class="tlink">Explore</span></a><a href="process-design.html" class="rv"><small>Service</small><b>Finance Setup &amp; Clean-up</b><p>Fix and document the process first, then automate it.</p><span class="tlink">Explore</span></a></div></div></section><section class="cta" id="contact"><div class="wrap cta-grid">
+  <div class="rv"><div class="label">Get started</div><h2 class="h2">Tell us the task. <em>We'll tell you if it's worth automating.</em></h2><p class="intro">A short call is the quickest way to see if we're a fit. No obligation.</p>
+    <ul class="clist"><li><b>Email</b><a href="mailto:info@finologynexus.com">info@finologynexus.com</a></li><li><b>Based in</b><span>Ahmedabad, India</span></li><li><b>Hours</b><span>Overlap with USA, UK, AU and UAE</span></li></ul>
+    <div class="alt-cta"><p><b>Not ready to talk?</b> Get a free score for your business in 4 minutes.</p><a href="finance-checkup.html" class="btn btn-gold">Run FinPulse</a></div>
+  </div>
+  <div class="form rv">
+  <h3>Discuss a custom tool or automation</h3><p class="sub">No client data needed at this stage.</p>
+  <form id="lead-form" data-fn-form="automation" novalidate>
+    <div class="fg">
+      <div class="fd"><label for="f-name">Name</label><input id="f-name" name="name" autocomplete="name" required></div>
+      <div class="fd"><label for="f-email">Work email</label><input id="f-email" name="email" type="email" autocomplete="email" required></div>
+      <div class="fd"><label for="f-company">Company</label><input id="f-company" name="company" autocomplete="organization"></div>
+      <div class="fd"><label for="f-country">Country</label><select id="f-country" name="country" required><option value="">Select</option><option>United States</option><option>United Kingdom</option><option>Australia</option><option>United Arab Emirates</option><option>India</option><option>Other</option></select></div>
+      
+      <div class="fd full"><label for="f-interest">I'm interested in</label><select id="f-interest" name="interest"><option>Bookkeeping &amp; accounting (free pilot file)</option><option>Financial reporting &amp; analysis</option><option>Data extraction</option><option>Finance setup or clean-up project</option><option>CashMap cash flow forecast</option><option selected>A custom tool or automation</option><option>Something else</option></select></div>
+      <div class="fd full"><label for="f-message">A little about your needs (optional)</label><textarea id="f-message" name="message" placeholder="For example: software, volume, deadlines"></textarea></div>
+      <div class="hp" aria-hidden="true"><label for="f-website">Website</label><input id="f-website" name="website" tabindex="-1" autocomplete="off"></div>
+    </div>
+    <div class="ffoot"><small>We only use your details to reply to you.</small><button type="submit" class="btn btn-ink">Send request <svg><use href="#arr"/></svg></button></div>
+    <div class="status" role="status" aria-live="polite"></div>
+  </form>
+</div>
+</div></section>
+</main>
+<footer class="fnx-f">
+  <div class="fnx-wrap">
+    <div class="fnx-ft">
+      <div class="fnx-about">
+        <a href="index.html" class="fnx-brand"><img src="Finology Nexus Logo.png" alt="" width="36" height="36" onerror="this.onerror=null;this.src='finology-logo.png'"><b>Finology <span>Nexus</span></b></a>
+        <p>Bookkeeping, reporting, data extraction and finance tools for accounting firms and businesses worldwide.</p>
+        <div class="fnx-soc">
+          <a href="https://www.linkedin.com/company/finology-nexus/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M4.98 3.5a2.5 2.5 0 11-.02 5 2.5 2.5 0 01.02-5zM3 9h4v12H3zM9 9h3.8v1.7h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1V21h-4v-5.5c0-1.3-.03-3-1.83-3-1.83 0-2.12 1.43-2.12 2.9V21H9z"/></svg></a>
+          <a href="https://x.com/FinologyN57162" target="_blank" rel="noopener" aria-label="X"><svg viewBox="0 0 24 24"><path d="M17.5 3h3l-6.6 7.5L21.7 21h-6.1l-4.8-6.2L5.3 21h-3l7.1-8.1L2 3h6.2l4.3 5.7L17.5 3zm-1 16.2h1.7L7.6 4.7H5.8l10.7 14.5z"/></svg></a>
+          <a href="mailto:info@finologynexus.com" aria-label="Email"><svg viewBox="0 0 24 24"><path d="M3 5h18v14H3zM4 6.5l8 6.5 8-6.5" fill="none" stroke="rgba(255,255,255,.75)" stroke-width="1.7"/></svg></a>
+        </div>
+      </div>
+      <div><h4>Services</h4><ul><li><a href="accounting.html">Bookkeeping &amp; Accounting</a></li><li><a href="financial-intelligence.html">Reporting &amp; Analysis</a></li><li><a href="data-extraction.html">Data Extraction</a></li><li><a href="process-design.html">Finance Setup &amp; Clean-up</a></li><li><a href="services.html">All services</a></li></ul></div>
+      <div><h4>Tools</h4><ul><li><a href="finpulse.html">FinPulse (free)</a></li><li><a href="cashmap.html">CashMap</a></li><li><a href="automation.html">Custom tools</a></li><li><a href="Solutions.html">All tools</a></li></ul></div>
+      <div><h4>Bookkeeping</h4><ul><li><a href="accounting.html?region=us">USA</a></li><li><a href="accounting.html?region=uk">United Kingdom</a></li><li><a href="accounting.html?region=au">Australia</a></li><li><a href="accounting.html?region=uae">UAE</a></li><li><a href="accounting.html#pilot">Free pilot file</a></li></ul></div>
+      <div><h4>Company</h4><ul><li><a href="aboutus.html">About</a></li><li><a href="brochure.html">Brochure</a></li><li><a href="blog.html">Insights</a></li><li><a href="contactus.html">Contact</a></li><li><a href="privacypolicy.html">Privacy</a></li><li><a href="termsofservice.html">Terms</a></li></ul></div>
+    </div>
+    <div class="fnx-fb"><span>© 2026 Finology Nexus · Ahmedabad, India</span><a href="mailto:info@finologynexus.com">info@finologynexus.com</a></div>
+  </div>
+</footer>
+<script src="fn.js"></script>
+</body>
+</html>

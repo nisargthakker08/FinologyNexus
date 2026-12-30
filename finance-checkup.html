@@ -25,7 +25,6 @@
     }
     html{scroll-behavior:smooth;}
     body{font-family:'DM Sans',sans-serif;background:var(--paper);color:var(--ink);min-height:100vh;-webkit-font-smoothing:antialiased;-webkit-user-select:none;-moz-user-select:none;user-select:none;}
-    nav{display:flex;align-items:center;justify-content:space-between;padding:1rem 3rem;border-bottom:1px solid var(--line);background:rgba(245,242,236,0.97);backdrop-filter:blur(12px);position:sticky;top:0;z-index:100;}
     .nav-brand{display:flex;align-items:center;gap:0.75rem;text-decoration:none;}
     .company-logo{width:36px;height:36px;object-fit:contain;}
     .nav-brand-text{font-family:'Cormorant Garamond',serif;font-size:1.3rem;font-weight:600;color:var(--ink);}
@@ -234,7 +233,7 @@
     .retake-btn:hover{border-color:var(--ink);color:var(--ink);}
     @keyframes countUp{from{opacity:0;transform:translateY(4px);}to{opacity:1;transform:none;}}
     @media(max-width:720px){
-      nav{padding:1rem 1.25rem;}
+
       #intro,#quiz{padding:2.5rem 1.25rem 4rem;}
       .intro-pillars{grid-template-columns:1fr 1fr;}
       .use-selector{grid-template-columns:1fr;}
@@ -274,16 +273,37 @@
       .print-only{display:block!important;}
       *{-webkit-print-color-adjust:exact;print-color-adjust:exact;}
       body{background:#fff!important;}
-      nav,.no-print,.retake-btn,.btn-upgrade{display:none!important;}
+      .fnx-h,.fnx-f,.no-print,.retake-btn,.btn-upgrade{display:none!important;}
       #teaser{max-width:none;padding:0;}
       .report-header,.report-section,.upgrade-block,.report-footer{break-inside:avoid;page-break-inside:avoid;}
     }
-  </style>
+  #intro h1{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:clamp(2.4rem,5vw,3.6rem);line-height:1.08;letter-spacing:-.015em;margin-bottom:1.25rem}#intro h1 em{font-style:italic;color:var(--accent)}</style>
 
 <!-- ================================================================
      FINOLOGY NEXUS · UNIVERSAL SNIPPET v5
      Replaces v4. Paste just before </head> on EVERY page.
-     ALSO DELETE from every page (near </body>):
+     ALSO DELETE from every page (near <footer class="fnx-f">
+  <div class="fnx-wrap">
+    <div class="fnx-ft">
+      <div class="fnx-about">
+        <a href="index.html" class="fnx-brand"><img src="Finology Nexus Logo.png" alt="" width="36" height="36" onerror="this.onerror=null;this.src='finology-logo.png'"><b>Finology <span>Nexus</span></b></a>
+        <p>Bookkeeping, reporting, data extraction and finance tools for accounting firms and businesses worldwide.</p>
+        <div class="fnx-soc">
+          <a href="https://www.linkedin.com/company/finology-nexus/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M4.98 3.5a2.5 2.5 0 11-.02 5 2.5 2.5 0 01.02-5zM3 9h4v12H3zM9 9h3.8v1.7h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1V21h-4v-5.5c0-1.3-.03-3-1.83-3-1.83 0-2.12 1.43-2.12 2.9V21H9z"/></svg></a>
+          <a href="https://x.com/FinologyN57162" target="_blank" rel="noopener" aria-label="X"><svg viewBox="0 0 24 24"><path d="M17.5 3h3l-6.6 7.5L21.7 21h-6.1l-4.8-6.2L5.3 21h-3l7.1-8.1L2 3h6.2l4.3 5.7L17.5 3zm-1 16.2h1.7L7.6 4.7H5.8l10.7 14.5z"/></svg></a>
+          <a href="mailto:info@finologynexus.com" aria-label="Email"><svg viewBox="0 0 24 24"><path d="M3 5h18v14H3zM4 6.5l8 6.5 8-6.5" fill="none" stroke="rgba(255,255,255,.75)" stroke-width="1.7"/></svg></a>
+        </div>
+      </div>
+      <div><h4>Services</h4><ul><li><a href="accounting.html">Bookkeeping &amp; Accounting</a></li><li><a href="financial-intelligence.html">Reporting &amp; Analysis</a></li><li><a href="data-extraction.html">Data Extraction</a></li><li><a href="process-design.html">Finance Setup &amp; Clean-up</a></li><li><a href="services.html">All services</a></li></ul></div>
+      <div><h4>Tools</h4><ul><li><a href="finpulse.html">FinPulse (free)</a></li><li><a href="cashmap.html">CashMap</a></li><li><a href="automation.html">Custom tools</a></li><li><a href="Solutions.html">All tools</a></li></ul></div>
+      <div><h4>Bookkeeping</h4><ul><li><a href="accounting.html?region=us">USA</a></li><li><a href="accounting.html?region=uk">United Kingdom</a></li><li><a href="accounting.html?region=au">Australia</a></li><li><a href="accounting.html?region=uae">UAE</a></li><li><a href="accounting.html#pilot">Free pilot file</a></li></ul></div>
+      <div><h4>Company</h4><ul><li><a href="aboutus.html">About</a></li><li><a href="brochure.html">Brochure</a></li><li><a href="blog.html">Insights</a></li><li><a href="contactus.html">Contact</a></li><li><a href="privacypolicy.html">Privacy</a></li><li><a href="termsofservice.html">Terms</a></li></ul></div>
+    </div>
+    <div class="fnx-fb"><span>© 2026 Finology Nexus · Ahmedabad, India</span><a href="mailto:info@finologynexus.com">info@finologynexus.com</a></div>
+  </div>
+</footer>
+<script src="fn.js"></script>
+</body>):
        - the <script> containing "async function trackVisit()"
        - the <script> containing "(async function () { function getSession()"
      Requires supabase-visitors-fix.sql to have been run once.
@@ -479,21 +499,25 @@ function attachFormCapture() {
 if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', attachFormCapture);
 else attachFormCapture();
 </script>
+  <link rel="stylesheet" href="fn-shell.css">
 </head>
 <body>
-  <nav>
-    <a href="index.html" class="nav-brand">
-      <img src="finology-logo.png" alt="Finology Nexus Logo" class="company-logo">
-      <span class="nav-brand-text">Finology <span>Nexus</span></span>
-    </a>
-    <span class="nav-tag">FinPulse · Financial Health Check</span>
-  </nav>
+<header class="fnx-h solid" id="fnx-h">
+  <div class="fnx-wrap fnx-in">
+    <a href="index.html" class="fnx-brand" aria-label="Finology Nexus home"><img src="finology-logo.png" alt="" width="38" height="38"><b>Finology <span>Nexus</span></b></a>
+    <ul class="fnx-menu"><li><a href="services.html">Services <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M2 3.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg></a><div class="fnx-drop"><a href="accounting.html"><b>Bookkeeping &amp; Accounting</b><span>Monthly bookkeeping, month-end close and overflow support</span></a><a href="financial-intelligence.html"><b>Financial Reporting &amp; Analysis</b><span>Management reports, analysis and forecasts</span></a><a href="data-extraction.html"><b>Data Extraction</b><span>PDFs, statements and portals turned into clean data</span></a><a href="process-design.html"><b>Finance Setup &amp; Clean-up</b><span>Catch-up books, software setup and processes</span></a><a href="services.html" class="more"><b>Compare all services →</b></a></div></li><li class="on"><a href="Solutions.html">Tools <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M2 3.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg></a><div class="fnx-drop"><a href="finpulse.html" class="on" aria-current="page"><b>FinPulse <span class="fnx-badge">Free</span></b><span>A 4-minute business health check</span></a><a href="cashmap.html"><b>CashMap</b><span>12-week cash flow forecast report</span></a><a href="automation.html"><b>Custom Tools &amp; AI Automation</b><span>Finance tools built around your business</span></a><a href="Solutions.html" class="more"><b>All tools →</b></a></div></li><li><a href="accounting.html#regions">Pricing </a></li><li><a href="aboutus.html">About <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M2 3.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg></a><div class="fnx-drop"><a href="aboutus.html"><b>Our Practice</b><span>The team and family practice behind our work</span></a><a href="brochure.html"><b>Brochure</b><span>A short booklet to read, print or share</span></a><a href="blog.html"><b>Insights</b><span>Articles on bookkeeping, reporting and finance operations</span></a></div></li><li><a href="contactus.html">Contact </a></li></ul>
+    <div class="fnx-right"><a href="contactus.html" class="fnx-cta">Book a call <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      <button class="fnx-burger" aria-label="Open menu" aria-expanded="false" aria-controls="fnx-panel"><i></i></button></div>
+  </div>
+  <nav class="fnx-panel" id="fnx-panel" aria-label="Mobile"><div class="grp"><p>Services</p><a href="accounting.html">Bookkeeping &amp; Accounting</a><a href="financial-intelligence.html">Financial Reporting &amp; Analysis</a><a href="data-extraction.html">Data Extraction</a><a href="process-design.html">Finance Setup &amp; Clean-up</a><a href="services.html">All services</a></div><div class="grp on"><p>Tools</p><a href="finpulse.html" class="on">FinPulse Free</a><a href="cashmap.html">CashMap</a><a href="automation.html">Custom Tools &amp; AI Automation</a><a href="Solutions.html">All tools</a></div><div class="grp"><p>Company</p><a href="aboutus.html">Our Practice</a><a href="brochure.html">Brochure</a><a href="blog.html">Insights</a><a href="accounting.html#regions">Pricing</a><a href="contactus.html">Contact</a></div><a href="contactus.html" class="fnx-cta">Book a call</a></nav>
+</header>
+<div style="height:84px" aria-hidden="true"></div>
 
   <!-- ══ INTRO ══ -->
   <div id="intro" class="screen active">
     <div class="intro-badge">Free Assessment · No Sign-Up</div>
     <h1>How financially healthy<br>is your <em>business, really?</em></h1>
-    <p class="intro-sub">12 questions. 4 minutes. An honest score with your top risk flags, peer benchmarks, and a teaser of the full report — personalised to your actual answers.</p>
+    <p class="intro-sub">12 questions. 4 minutes. An honest score with your top risk flags, peer benchmarks, and a teaser of the full report, personalised to your actual answers.</p>
 
     <div class="intro-pillars">
       <div class="pillar-cell">
@@ -595,20 +619,20 @@ else attachFormCapture();
     }
 
     // ─────────────────────────────────────────────────
-    // QUIZ SECTIONS — with rich sub-text on each option
+    // QUIZ SECTIONS, with rich sub-text on each option
     // ─────────────────────────────────────────────────
     const sections = [
       {
         title:'Business Overview',
         questions:[
-          {id:'company',label:'Company name',hint:'Optional — personalises your report',type:'text',placeholder:'e.g. Acme Ltd'},
+          {id:'company',label:'Company name',hint:'Optional, personalises your report',type:'text',placeholder:'e.g. Acme Ltd'},
           {id:'country',label:'Country of primary operations',hint:'',type:'select',options:['United Kingdom','United States','Australia','Canada','Singapore','UAE / Gulf','Germany','France','Netherlands','India','Other']},
           {id:'industry',label:'Industry',hint:'This shapes margin benchmarks in your report',type:'select',options:['Technology / SaaS','Financial Services / Fintech','Manufacturing','Retail / E-commerce','Professional Services','Healthcare','Real Estate','Logistics / Supply Chain','Media / Marketing','Other']},
           {id:'stage',label:'Business stage',hint:'',type:'radio',options:[
-            {val:'Early',label:'Early stage',sub:'Pre-revenue or under 1 year — high burn, limited track record',indicator:'na'},
-            {val:'Growth',label:'Growth stage',sub:'1–5 years, actively scaling — typical burn and revenue volatility',indicator:'ok'},
-            {val:'Established',label:'Established',sub:'5+ years, stable operations — financial discipline expected',indicator:'ok'},
-            {val:'Enterprise',label:'Enterprise',sub:'Large, multi-entity — complexity and governance requirements are high',indicator:'na'},
+            {val:'Early',label:'Early stage',sub:'Pre-revenue or under 1 year, high burn, limited track record',indicator:'na'},
+            {val:'Growth',label:'Growth stage',sub:'1–5 years, actively scaling, typical burn and revenue volatility',indicator:'ok'},
+            {val:'Established',label:'Established',sub:'5+ years, stable operations, financial discipline expected',indicator:'ok'},
+            {val:'Enterprise',label:'Enterprise',sub:'Large, multi-entity, complexity and governance requirements are high',indicator:'na'},
           ]}
         ]
       },
@@ -616,28 +640,28 @@ else attachFormCapture();
         title:'Profitability & Revenue',
         questions:[
           {id:'revenue_trend',label:'Revenue trend over the past 12 months',hint:'',type:'radio',options:[
-            {val:'High',label:'Growing 20%+ year-on-year',sub:'Strong commercial momentum — the primary test now is whether margins are keeping pace',indicator:'strong'},
-            {val:'Moderate',label:'Growing 5–20% year-on-year',sub:'Solid, sustainable growth — the question is whether it is profitable growth',indicator:'ok'},
-            {val:'Flat',label:'Flat — roughly the same',sub:'Stability is not inherently bad, but market share and cost inflation deserve scrutiny',indicator:'ok'},
-            {val:'Declining',label:'Declining',sub:'Structural risk if sustained — revenue decline with fixed costs is the classic margin trap',indicator:'weak'},
+            {val:'High',label:'Growing 20%+ year-on-year',sub:'Strong commercial momentum, the primary test now is whether margins are keeping pace',indicator:'strong'},
+            {val:'Moderate',label:'Growing 5–20% year-on-year',sub:'Solid, sustainable growth, the question is whether it is profitable growth',indicator:'ok'},
+            {val:'Flat',label:'Flat, roughly the same',sub:'Stability is not inherently bad, but market share and cost inflation deserve scrutiny',indicator:'ok'},
+            {val:'Declining',label:'Declining',sub:'Structural risk if sustained, revenue decline with fixed costs is the classic margin trap',indicator:'weak'},
           ]},
-          {id:'gross_margin',label:'Approximate gross margin',hint:'Revenue minus direct costs as a % of revenue — leave profit discussion to the next question',type:'radio',options:[
-            {val:'High',label:'Above 60%',sub:'Strong unit economics — characteristic of SaaS, high-value services, or IP businesses',indicator:'strong'},
-            {val:'Mid',label:'40–60%',sub:'Healthy for most service businesses; tight for pure software — depends heavily on industry',indicator:'ok'},
-            {val:'Low',label:'20–40%',sub:'Typical for distribution, lower-margin services — fine if volumes are high and costs controlled',indicator:'ok'},
-            {val:'VeryLow',label:'Below 20% or unsure',sub:'Pressure point — either a high-volume business (retail, logistics) or a structural margin issue',indicator:'weak'},
+          {id:'gross_margin',label:'Approximate gross margin',hint:'Revenue minus direct costs as a % of revenue, leave profit discussion to the next question',type:'radio',options:[
+            {val:'High',label:'Above 60%',sub:'Strong unit economics, characteristic of SaaS, high-value services, or IP businesses',indicator:'strong'},
+            {val:'Mid',label:'40–60%',sub:'Healthy for most service businesses; tight for pure software, depends heavily on industry',indicator:'ok'},
+            {val:'Low',label:'20–40%',sub:'Typical for distribution, lower-margin services, fine if volumes are high and costs controlled',indicator:'ok'},
+            {val:'VeryLow',label:'Below 20% or unsure',sub:'Pressure point, either a high-volume business (retail, logistics) or a structural margin issue',indicator:'weak'},
           ]},
           {id:'net_profit',label:'Current net profitability',hint:'After all operating expenses, tax, and interest',type:'radio',options:[
-            {val:'Strong',label:'Profitable with healthy margins (>10%)',sub:'Generating real cash, not just revenue — this is what sustainable operations look like',indicator:'strong'},
-            {val:'Thin',label:'Profitable but margins are thin (2–10%)',sub:'Operational but exposed — any revenue pressure or cost shock removes the buffer',indicator:'ok'},
-            {val:'Break',label:'Breakeven or fluctuating month-to-month',sub:'Living close to zero — requires tight cash management and clear path to consistent profitability',indicator:'weak'},
-            {val:'Loss',label:'Loss-making',sub:'Burning cash deliberately (growth) or structurally (concern) — context is everything here',indicator:'weak'},
+            {val:'Strong',label:'Profitable with healthy margins (>10%)',sub:'Generating real cash, not just revenue, this is what sustainable operations look like',indicator:'strong'},
+            {val:'Thin',label:'Profitable but margins are thin (2–10%)',sub:'Operational but exposed, any revenue pressure or cost shock removes the buffer',indicator:'ok'},
+            {val:'Break',label:'Breakeven or fluctuating month-to-month',sub:'Living close to zero, requires tight cash management and clear path to consistent profitability',indicator:'weak'},
+            {val:'Loss',label:'Loss-making',sub:'Burning cash deliberately (growth) or structurally (concern), context is everything here',indicator:'weak'},
           ]},
           {id:'budget_variance',label:'How closely do actuals track against budget?',hint:'',type:'radio',options:[
-            {val:'Tight',label:'Within 5% — very accurate forecasting',sub:'Exceptional financial discipline — your models reflect business reality closely',indicator:'strong'},
-            {val:'Ok',label:'5–15% variance — reasonable predictability',sub:'Normal range for growing businesses — some variance is expected and healthy',indicator:'ok'},
-            {val:'Wide',label:'15–30% variance — often surprised',sub:'Forecasting models need recalibration — this creates downstream cash and planning problems',indicator:'weak'},
-            {val:'None',label:'No formal budget or not tracked',sub:'Reactive financial management — decisions are made without a forward view',indicator:'weak'},
+            {val:'Tight',label:'Within 5%, very accurate forecasting',sub:'Exceptional financial discipline, your models reflect business reality closely',indicator:'strong'},
+            {val:'Ok',label:'5–15% variance, reasonable predictability',sub:'Normal range for growing businesses, some variance is expected and healthy',indicator:'ok'},
+            {val:'Wide',label:'15–30% variance, often surprised',sub:'Forecasting models need recalibration, this creates downstream cash and planning problems',indicator:'weak'},
+            {val:'None',label:'No formal budget or not tracked',sub:'Reactive financial management, decisions are made without a forward view',indicator:'weak'},
           ]}
         ]
       },
@@ -645,22 +669,22 @@ else attachFormCapture();
         title:'Cash Flow & Liquidity',
         questions:[
           {id:'cash_runway',label:'Current cash runway',hint:'Months of operating expenses covered by existing cash and near-term receivables',type:'radio',options:[
-            {val:'Long',label:'18+ months',sub:'Comfortable position — sufficient runway to navigate disruption and invest in growth',indicator:'strong'},
-            {val:'Ok',label:'6–18 months',sub:'Adequate — sufficient for most scenarios, but worth maintaining a rolling forecast',indicator:'ok'},
-            {val:'Short',label:'3–6 months',sub:'Tight — requires careful management and a clear plan to extend runway before it becomes critical',indicator:'weak'},
-            {val:'Critical',label:'Less than 3 months or uncertain',sub:'Critical — immediate action required on collections, costs, or external financing',indicator:'weak'},
+            {val:'Long',label:'18+ months',sub:'Comfortable position, sufficient runway to navigate disruption and invest in growth',indicator:'strong'},
+            {val:'Ok',label:'6–18 months',sub:'Adequate, sufficient for most scenarios, but worth maintaining a rolling forecast',indicator:'ok'},
+            {val:'Short',label:'3–6 months',sub:'Tight, requires careful management and a clear plan to extend runway before it becomes critical',indicator:'weak'},
+            {val:'Critical',label:'Less than 3 months or uncertain',sub:'Critical, immediate action required on collections, costs, or external financing',indicator:'weak'},
           ]},
-          {id:'collection',label:'Average debtor days — time to collect from customers',hint:'',type:'radio',options:[
-            {val:'Fast',label:'Under 30 days',sub:'Excellent collection efficiency — minimal working capital tied up in receivables',indicator:'strong'},
-            {val:'Normal',label:'30–60 days',sub:'Standard for B2B — watchable but not concerning if consistent',indicator:'ok'},
-            {val:'Slow',label:'60–90 days',sub:'Elevated — creates real working capital pressure, especially in growth phases',indicator:'weak'},
-            {val:'VerySlow',label:'Over 90 days or frequent late payments',sub:'Working capital drain — cash is being consumed before it arrives',indicator:'weak'},
+          {id:'collection',label:'Average debtor days, time to collect from customers',hint:'',type:'radio',options:[
+            {val:'Fast',label:'Under 30 days',sub:'Excellent collection efficiency, minimal working capital tied up in receivables',indicator:'strong'},
+            {val:'Normal',label:'30–60 days',sub:'Standard for B2B, watchable but not concerning if consistent',indicator:'ok'},
+            {val:'Slow',label:'60–90 days',sub:'Elevated, creates real working capital pressure, especially in growth phases',indicator:'weak'},
+            {val:'VerySlow',label:'Over 90 days or frequent late payments',sub:'Working capital drain, cash is being consumed before it arrives',indicator:'weak'},
           ]},
           {id:'cashflow_mgmt',label:'How is cash flow managed day-to-day?',hint:'',type:'radio',options:[
-            {val:'Proactive',label:'Proactive — rolling 13-week forecast, clear visibility',sub:'Best-practice cash management — you see problems before they arrive',indicator:'strong'},
-            {val:'Monthly',label:'Monthly reviews with reasonable visibility',sub:'Functional — misses short-term timing gaps but catches structural issues',indicator:'ok'},
-            {val:'Reactive',label:'Reactive — managed as issues arise',sub:'Risky — no lead time to act before a cash problem becomes a crisis',indicator:'weak'},
-            {val:'Crisis',label:'Have had at least one cash crisis in the past 12 months',sub:'Pattern of concern — structural cash management issue that needs root-cause analysis',indicator:'weak'},
+            {val:'Proactive',label:'Proactive, rolling 13-week forecast, clear visibility',sub:'Best-practice cash management, you see problems before they arrive',indicator:'strong'},
+            {val:'Monthly',label:'Monthly reviews with reasonable visibility',sub:'Functional, misses short-term timing gaps but catches structural issues',indicator:'ok'},
+            {val:'Reactive',label:'Reactive, managed as issues arise',sub:'Risky, no lead time to act before a cash problem becomes a crisis',indicator:'weak'},
+            {val:'Crisis',label:'Have had at least one cash crisis in the past 12 months',sub:'Pattern of concern, structural cash management issue that needs root-cause analysis',indicator:'weak'},
           ]}
         ]
       },
@@ -668,22 +692,22 @@ else attachFormCapture();
         title:'Risk & Exposure',
         questions:[
           {id:'vendor_concentration',label:'Vendor / supplier concentration',hint:'',type:'radio',options:[
-            {val:'Low',label:'Diversified — no single vendor above 20% of spend',sub:'Low concentration risk — your supply chain has structural resilience',indicator:'strong'},
-            {val:'Moderate',label:'1–2 vendors represent 20–40% of spend',sub:'Moderate — monitor these relationships actively and maintain alternatives',indicator:'ok'},
-            {val:'High',label:'Key vendors represent 40%+ of spend',sub:'Elevated risk — vendor failure or pricing pressure has material P&L impact',indicator:'weak'},
-            {val:'Critical',label:'Single-vendor dependency for a critical function',sub:'Critical risk — a single point of failure in your supply chain',indicator:'weak'},
+            {val:'Low',label:'Diversified, no single vendor above 20% of spend',sub:'Low concentration risk, your supply chain has structural resilience',indicator:'strong'},
+            {val:'Moderate',label:'1–2 vendors represent 20–40% of spend',sub:'Moderate, monitor these relationships actively and maintain alternatives',indicator:'ok'},
+            {val:'High',label:'Key vendors represent 40%+ of spend',sub:'Elevated risk, vendor failure or pricing pressure has material P&L impact',indicator:'weak'},
+            {val:'Critical',label:'Single-vendor dependency for a critical function',sub:'Critical risk, a single point of failure in your supply chain',indicator:'weak'},
           ]},
           {id:'cross_border',label:'Cross-border financial flows',hint:'Foreign subsidiaries, overseas payments, FX exposure, transfer pricing',type:'radio',options:[
-            {val:'None',label:'No — purely domestic operations',sub:'Simplified financial profile — no FX or regulatory layering',indicator:'strong'},
-            {val:'Minor',label:'Minor international transactions',sub:'Manageable — some FX risk but limited complexity',indicator:'ok'},
-            {val:'Significant',label:'Significant cross-border flows with FX exposure',sub:'Requires active management — FX volatility directly impacts margins',indicator:'weak'},
-            {val:'Complex',label:'Transfer pricing or repatriation is a concern',sub:'High complexity — regulatory and tax risk that needs specialist oversight',indicator:'weak'},
+            {val:'None',label:'No, purely domestic operations',sub:'Simplified financial profile, no FX or regulatory layering',indicator:'strong'},
+            {val:'Minor',label:'Minor international transactions',sub:'Manageable, some FX risk but limited complexity',indicator:'ok'},
+            {val:'Significant',label:'Significant cross-border flows with FX exposure',sub:'Requires active management, FX volatility directly impacts margins',indicator:'weak'},
+            {val:'Complex',label:'Transfer pricing or repatriation is a concern',sub:'High complexity, regulatory and tax risk that needs specialist oversight',indicator:'weak'},
           ]},
           {id:'biggest_concern',label:'Single biggest financial concern right now',hint:'This most heavily influences your personalised findings',type:'radio',options:[
-            {val:'Profitability',label:'Profitability — margins under pressure',sub:'',indicator:'na'},
-            {val:'CashFlow',label:'Cash flow — liquidity and timing',sub:'',indicator:'na'},
-            {val:'Growth',label:'Growth — funding expansion efficiently',sub:'',indicator:'na'},
-            {val:'Risk',label:'Risk — compliance, vendor, or FX exposure',sub:'',indicator:'na'},
+            {val:'Profitability',label:'Profitability, margins under pressure',sub:'',indicator:'na'},
+            {val:'CashFlow',label:'Cash flow, liquidity and timing',sub:'',indicator:'na'},
+            {val:'Growth',label:'Growth, funding expansion efficiently',sub:'',indicator:'na'},
+            {val:'Risk',label:'Risk, compliance, vendor, or FX exposure',sub:'',indicator:'na'},
           ]}
         ]
       }
@@ -701,7 +725,7 @@ else attachFormCapture();
       const sec = sections[idx];
       const body = document.getElementById('quiz-body');
       const pct = Math.round((idx / sections.length) * 100);
-      document.getElementById('prog-label').textContent = `Section ${idx+1} of ${sections.length} — ${sec.title}`;
+      document.getElementById('prog-label').textContent = `Section ${idx+1} of ${sections.length}, ${sec.title}`;
       document.getElementById('prog-pct').textContent = pct+'%';
       document.getElementById('prog-fill').style.width = pct+'%';
 
@@ -710,7 +734,7 @@ else attachFormCapture();
 
       let html = `<div class="section-divider">${sec.title}</div>`;
       if (idx === 0 && useCase !== 'self') {
-        html += `<div style="background:var(--amber-pale);border:1px solid rgba(201,125,32,0.2);padding:0.75rem 1rem;margin-bottom:1.5rem;font-size:0.82rem;color:var(--amber);font-family:'DM Mono',monospace;font-size:0.62rem;letter-spacing:0.06em;">Mode: ${useLabel.toUpperCase()} — answer based on observable signals or known information about the target company.</div>`;
+        html += `<div style="background:var(--amber-pale);border:1px solid rgba(201,125,32,0.2);padding:0.75rem 1rem;margin-bottom:1.5rem;font-size:0.82rem;color:var(--amber);font-family:'DM Mono',monospace;font-size:0.62rem;letter-spacing:0.06em;">Mode: ${useLabel.toUpperCase()}, answer based on observable signals or known information about the target company.</div>`;
       }
 
       sec.questions.forEach(q => {
@@ -891,22 +915,22 @@ else attachFormCapture();
       const stage = a.stage || 'Growth';
 
       if (a.cash_runway === 'Critical') {
-        findings.push({sev:'r', title:'Cash runway under 3 months — immediate risk',
+        findings.push({sev:'r', title:'Cash runway under 3 months, immediate risk',
           detail:`At less than 3 months of operating cover, you are in reactive territory. The priority is to accelerate collections, review discretionary spend, and establish a clear 13-week cash forecast before any strategic decisions. For a ${stage} business, this is the single highest priority.`,
           benchmark:`Most ${ind} businesses maintain 6+ months runway`});
       }
       if (a.cashflow_mgmt === 'Crisis') {
         findings.push({sev:'r', title:'Cash crises have occurred in the past 12 months',
-          detail:`A cash crisis is almost always a symptom of structural issues — either in collections, costs, or planning. The fact that this has happened recently significantly increases the risk of recurrence without a systematic change.`,
-          benchmark:'Pattern of concern — not a one-time event'});
+          detail:`A cash crisis is almost always a symptom of structural issues, either in collections, costs, or planning. The fact that this has happened recently significantly increases the risk of recurrence without a systematic change.`,
+          benchmark:'Pattern of concern, not a one-time event'});
       }
       if (a.net_profit === 'Loss' && (stage === 'Established' || stage === 'Enterprise')) {
-        findings.push({sev:'r', title:`Loss-making at ${stage.toLowerCase()} stage — structural concern`,
+        findings.push({sev:'r', title:`Loss-making at ${stage.toLowerCase()} stage, structural concern`,
           detail:`Consistent loss-making at this stage suggests either a structural cost problem or a revenue model issue. Unlike early-stage businesses where losses are expected, an established operation should be generating positive returns. Immediate P&L review is required.`,
           benchmark:`${ind} peers at your stage are typically net positive`});
       }
       if (a.vendor_concentration === 'Critical') {
-        findings.push({sev:'r', title:'Single-vendor dependency — critical operational risk',
+        findings.push({sev:'r', title:'Single-vendor dependency, critical operational risk',
           detail:`Depending on one vendor for a critical function creates a single point of failure in your operation. Vendor financial distress, contract changes, or service failures would have immediate, material consequences. Diversification planning should be underway now.`,
           benchmark:'Best-in-class supplier governance: no vendor above 40% of critical spend'});
       }
@@ -923,7 +947,7 @@ else attachFormCapture();
       }
       if (a.collection === 'Slow' || a.collection === 'VerySlow') {
         const days = a.collection === 'VerySlow' ? '90+' : '60–90';
-        findings.push({sev:'a', title:`Debtor days at ${days} — working capital under pressure`,
+        findings.push({sev:'a', title:`Debtor days at ${days}, working capital under pressure`,
           detail:`${days}-day collection cycles are consuming significant working capital. For a ${stage} business, slow collections are often the hidden driver of cash problems even when revenue is healthy. An immediate AR review and tightened credit terms would have direct cash impact.`,
           benchmark:`${ind} best practice: 30–45 debtor days`});
       }
@@ -935,7 +959,7 @@ else attachFormCapture();
           benchmark:'Well-run businesses maintain variance below 10%'});
       }
       if (a.vendor_concentration === 'High') {
-        findings.push({sev:'a', title:'Vendor concentration elevated — mitigation plan needed',
+        findings.push({sev:'a', title:'Vendor concentration elevated, mitigation plan needed',
           detail:`When 40%+ of spend runs through key vendors, you are exposed to their pricing decisions, financial health, and service continuity. A formal vendor risk register with concentration thresholds and pre-approved alternatives would give you structured governance.`,
           benchmark:'Target: no single vendor above 25–30% of category spend'});
       }
@@ -949,18 +973,18 @@ else attachFormCapture();
       }
       if (a.cross_border === 'Complex') {
         findings.push({sev:'a', title:'Transfer pricing and repatriation create regulatory exposure',
-          detail:`Cross-border financial complexity — especially transfer pricing and repatriation — creates both tax risk and regulatory exposure that compounds quietly. Documentation gaps are often discovered at the worst possible moment (audit, acquisition, investor due diligence). A compliance review is lower-cost than retrospective remediation.`,
+          detail:`Cross-border financial complexity, especially transfer pricing and repatriation, creates both tax risk and regulatory exposure that compounds quietly. Documentation gaps are often discovered at the worst possible moment (audit, acquisition, investor due diligence). A compliance review is lower-cost than retrospective remediation.`,
           benchmark:'FEMA / OECD transfer pricing documentation: a compliance non-negotiable'});
       }
       if (a.cashflow_mgmt === 'Reactive') {
-        findings.push({sev:'a', title:'Cash management is reactive — no forward visibility',
+        findings.push({sev:'a', title:'Cash management is reactive, no forward visibility',
           detail:`Reactive cash management means you are always responding to problems rather than preventing them. The transition to a 13-week rolling forecast is a 2–3 week implementation that immediately changes your decision-making quality and reduces crisis frequency.`,
           benchmark:'Best practice: 13-week rolling cash forecast reviewed weekly'});
       }
 
       if (a.cash_runway === 'Long') {
         findings.push({sev:'g', title:'Runway is a genuine operational strength',
-          detail:`18+ months of cash runway means you can make strategic decisions without financing pressure. This is a competitive advantage — most businesses at your stage are operating with significantly tighter buffers.`,
+          detail:`18+ months of cash runway means you can make strategic decisions without financing pressure. This is a competitive advantage, most businesses at your stage are operating with significantly tighter buffers.`,
           benchmark:`You are in the top tier for runway management in ${ind}`});
       }
       if (a.revenue_trend === 'High' && a.net_profit !== 'Loss') {
@@ -970,18 +994,18 @@ else attachFormCapture();
       }
       if (a.cashflow_mgmt === 'Proactive') {
         findings.push({sev:'g', title:'Cash management is best-practice',
-          detail:`A 13-week rolling forecast is the most impactful single tool in financial operations. The fact that you have this in place means you have lead time to act on problems before they become crises — a real competitive operational advantage.`,
+          detail:`A 13-week rolling forecast is the most impactful single tool in financial operations. The fact that you have this in place means you have lead time to act on problems before they become crises, a real competitive operational advantage.`,
           benchmark:'Fewer than 30% of businesses at your stage have this in place'});
       }
       if (a.vendor_concentration === 'Low') {
         findings.push({sev:'g', title:'Vendor diversification is well-managed',
-          detail:`No single vendor above 20% of spend is excellent concentration risk management. This resilience often gets taken for granted until a supplier fails — at which point businesses without this discipline face significant disruption.`,
+          detail:`No single vendor above 20% of spend is excellent concentration risk management. This resilience often gets taken for granted until a supplier fails, at which point businesses without this discipline face significant disruption.`,
           benchmark:'Ahead of industry average for vendor governance'});
       }
       if (a.collection === 'Fast') {
         findings.push({sev:'g', title:'Collection efficiency is a working capital advantage',
           detail:`Under-30-day collection cycles free up cash that most businesses have trapped in receivables. This directly reduces your working capital requirement and gives you flexibility that slower-collecting competitors do not have.`,
-          benchmark:`${ind} median debtor days: 45–60 — you are meaningfully ahead`});
+          benchmark:`${ind} median debtor days: 45–60, you are meaningfully ahead`});
       }
 
       const order = {r:0, a:1, g:2};
@@ -1028,11 +1052,11 @@ else attachFormCapture();
         long:`The fundamentals are sound, but ${worstDim} is dragging the overall score and needs structured attention. At this score, the gap between good and excellent is often one or two specific operational changes.`
       };
       if (overall >= 56) return {
-        short:`Mixed picture — strengths in ${bestDim}, gaps in ${worstDim}.`,
+        short:`Mixed picture, strengths in ${bestDim}, gaps in ${worstDim}.`,
         long:`The business has real strengths, but the gaps in ${worstDim} are material enough to limit growth capacity and create vulnerability. Targeted fixes in the right order would have outsized impact on the overall score.`
       };
       if (overall >= 40) return {
-        short:`Below-average score — multiple dimensions need attention.`,
+        short:`Below-average score, multiple dimensions need attention.`,
         long:`The scorecard surfaces issues across more than one dimension. This pattern typically means the business has been managing operationally without a structured financial function. The good news: most of what's dragging this score is fixable with process changes rather than capital.`
       };
       return {
@@ -1049,9 +1073,9 @@ else attachFormCapture();
       const peerPos = overall >= bench.p75 ? 'top quartile' : overall >= bench.p50 ? 'above median' : overall >= bench.p25 ? 'below median' : 'bottom quartile';
 
       const marginNote = {
-        High: 'Gross margin above 60% is exceptional — this suggests strong pricing power or a highly efficient cost structure.',
-        Mid: `40–60% gross margin is workable for ${ind} — the question is whether it is being maintained as revenue scales.`,
-        Low: `Sub-40% gross margin is a squeeze point — particularly if revenue growth is not offsetting cost inflation.`,
+        High: 'Gross margin above 60% is exceptional, this suggests strong pricing power or a highly efficient cost structure.',
+        Mid: `40–60% gross margin is workable for ${ind}, the question is whether it is being maintained as revenue scales.`,
+        Low: `Sub-40% gross margin is a squeeze point, particularly if revenue growth is not offsetting cost inflation.`,
         VeryLow: `Below-20% margin leaves almost no buffer for cost shocks or pricing pressure.`,
       }[a.gross_margin] || '';
 
@@ -1062,7 +1086,7 @@ else attachFormCapture();
         Critical: 'Sub-3-month runway requires immediate management attention.',
       }[a.cash_runway] || '';
 
-      return `This ${stage} business in ${ind} scores ${overall}/100 overall — placing it in the ${peerPos} for comparable companies. ${marginNote} ${runwayNote} The ${profitability > cashflow ? 'profitability' : 'cash flow'} dimension ${profitability > cashflow ? `scores better at ${profitability}` : `is the weaker area at ${cashflow}`}/100, reflecting ${a.cashflow_mgmt === 'Proactive' ? 'well-managed cash operations' : a.cashflow_mgmt === 'Crisis' ? 'recent cash management challenges that need structural resolution' : 'room for operational improvement'}. Efficiency at ${efficiency}/100 ${efficiency >= 70 ? 'reflects good process discipline' : 'indicates process and forecasting discipline could be meaningfully improved'}.`;
+      return `This ${stage} business in ${ind} scores ${overall}/100 overall, placing it in the ${peerPos} for comparable companies. ${marginNote} ${runwayNote} The ${profitability > cashflow ? 'profitability' : 'cash flow'} dimension ${profitability > cashflow ? `scores better at ${profitability}` : `is the weaker area at ${cashflow}`}/100, reflecting ${a.cashflow_mgmt === 'Proactive' ? 'well-managed cash operations' : a.cashflow_mgmt === 'Crisis' ? 'recent cash management challenges that need structural resolution' : 'room for operational improvement'}. Efficiency at ${efficiency}/100 ${efficiency >= 70 ? 'reflects good process discipline' : 'indicates process and forecasting discipline could be meaningfully improved'}.`;
     }
 
     async function submitQuiz() {
@@ -1104,8 +1128,8 @@ Band: ${getBand(scores.overall)}
 
 Write a JSON with:
 {
-  "exec_summary_para2": "<2 sentences of additional expert commentary on the specific combination of scores — mention the industry, stage, and what the score combination means structurally. Do NOT repeat what is already covered. Be specific.>",
-  "full_report_hook": "<2 sentences — what specific insights the full paid report would surface that the teaser doesn't. Be concrete about what numbers and analyses would appear.>",
+  "exec_summary_para2": "<2 sentences of additional expert commentary on the specific combination of scores, mention the industry, stage, and what the score combination means structurally. Do NOT repeat what is already covered. Be specific.>",
+  "full_report_hook": "<2 sentences, what specific insights the full paid report would surface that the teaser doesn't. Be concrete about what numbers and analyses would appear.>",
   "action_count": <integer 4-7>
 }`}]
           })
@@ -1268,13 +1292,13 @@ Write a JSON with:
         <!-- EXECUTIVE SUMMARY -->
         <div class="report-section">
           <div class="rs-head">Executive Summary</div>
-          <div class="rs-title">Financial Position — Assessed Against Industry</div>
+          <div class="rs-title">Financial Position, Assessed Against Industry</div>
           <div class="rs-body"><p>${summaryFull}</p></div>
         </div>
 
-        <!-- KEY FINDINGS — TOP 3 (VISIBLE) -->
+        <!-- KEY FINDINGS, TOP 3 (VISIBLE) -->
         <div class="report-section">
-          <div class="rs-head">Key Findings — Showing 3 of ${allFindings.length} total</div>
+          <div class="rs-head">Key Findings, Showing 3 of ${allFindings.length} total</div>
           <div class="rs-title">What the Numbers Are Telling You</div>
           <ul class="finding-list">
             ${topFindings.map(f=>`
@@ -1314,14 +1338,14 @@ Write a JSON with:
         <!-- LOCKED: Full findings -->
         <div class="locked-section">
           <div class="locked-content">
-            <div class="rs-head">Remaining ${allFindings.length - 3} Findings — Full Analysis</div>
+            <div class="rs-head">Remaining ${allFindings.length - 3} Findings, Full Analysis</div>
             <div class="rs-title">Complete Risk Register and Opportunity Map</div>
             <div class="rs-body">
-              ${allFindings.slice(3).map(f=>`<p><strong>${f.title}</strong> — ${f.detail}</p>`).join('') || '<p>Deeper analysis of efficiency drivers, benchmarking details, and secondary risk factors...</p>'}
+              ${allFindings.slice(3).map(f=>`<p><strong>${f.title}</strong>, ${f.detail}</p>`).join('') || '<p>Deeper analysis of efficiency drivers, benchmarking details, and secondary risk factors...</p>'}
             </div>
           </div>
           <div class="lock-overlay">
-            <div class="lock-badge"><span>Full Report — ${allFindings.length} total findings</span></div>
+            <div class="lock-badge"><span>Full Report, ${allFindings.length} total findings</span></div>
             <div class="lock-text">Complete risk register unlocked in the full report</div>
           </div>
         </div>
@@ -1329,13 +1353,13 @@ Write a JSON with:
         <!-- LOCKED: Action plan -->
         <div class="locked-section">
           <div class="locked-content">
-            <div class="rs-head">Priority Action Plan — ${actionCount} Recommendations</div>
+            <div class="rs-head">Priority Action Plan, ${actionCount} Recommendations</div>
             <div class="rs-title">What to Fix, In What Order</div>
             <div class="rs-body">
-              <p>01 — Address ${topFindings[0]?.title || 'primary risk'} by implementing...</p>
-              <p>02 — Restructure your cash flow forecasting to account for...</p>
-              <p>03 — Vendor risk mitigation: establish concentration thresholds...</p>
-              <p>04 — Margin improvement: ${actionCount > 4 ? '+ ' + (actionCount - 3) + ' more recommendations in full report' : 'Final recommendations...'}</p>
+              <p>01, Address ${topFindings[0]?.title || 'primary risk'} by implementing...</p>
+              <p>02, Restructure your cash flow forecasting to account for...</p>
+              <p>03, Vendor risk mitigation: establish concentration thresholds...</p>
+              <p>04, Margin improvement: ${actionCount > 4 ? '+ ' + (actionCount - 3) + ' more recommendations in full report' : 'Final recommendations...'}</p>
             </div>
           </div>
           <div class="lock-overlay">
@@ -1390,10 +1414,10 @@ Write a JSON with:
             <div class="price-amount"><span class="price-currency">$</span>199</div>
             <div class="price-desc">One-time · PDF + live debrief call · 3 business day delivery</div>
           </div>
-          <button class="btn-upgrade" onclick="window.location.href='mailto:info@finologynexus.online?subject=Full FinPulse Report — ${encodeURIComponent(company)}&body=Hi, I completed the FinPulse check for ${encodeURIComponent(company)} (score: ${scores.overall}/100) and would like the full report. My industry: ${encodeURIComponent(a.industry||'')}. My country: ${encodeURIComponent(a.country||'')}'">
+          <button class="btn-upgrade" onclick="window.location.href='mailto:info@finologynexus.com?subject=Full FinPulse Report, ${encodeURIComponent(company)}&body=Hi, I completed the FinPulse check for ${encodeURIComponent(company)} (score: ${scores.overall}/100) and would like the full report. My industry: ${encodeURIComponent(a.industry||'')}. My country: ${encodeURIComponent(a.country||'')}'">
             Get the Full Report for $199 →
           </button>
-          <div class="upgrade-disclaimer">Have questions first? Email info@finologynexus.online or book a 15-min call.</div>
+          <div class="upgrade-disclaimer">Have questions first? Email info@finologynexus.com or book a 15-min call.</div>
         </div>
 
         <!-- YOUR ANSWERS (appears in the downloaded PDF only) -->
@@ -1554,7 +1578,7 @@ Write a JSON with:
       } catch (e) {
         console.warn('Follow-up save error:', e.message);
         btn.disabled = false; btn.textContent = 'Request Review';
-        msg.textContent = 'Sorry, something went wrong. Please email info@finologynexus.online.'; msg.className = 'fpf-msg err';
+        msg.textContent = 'Sorry, something went wrong. Please email info@finologynexus.com.'; msg.className = 'fpf-msg err';
       }
     }
 
